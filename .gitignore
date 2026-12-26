@@ -1,0 +1,11 @@
+# Ignore local files and personal answers
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+private/
+notes/
+answers/

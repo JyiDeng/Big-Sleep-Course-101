@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>十分钟盲审 · 大眠理论</title>
+<meta name="description" content="核对四个案例，找出可以交接的一项。">
+<meta name="theme-color" content="#faf9f5">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>五章讲义</h2><a href="practice.html"><small>01</small>哪些能力值得亲自练</a><a href="wait.html"><small>02</small>今天动手，还是等下一代模型</a><a href="delegate.html"><small>03</small>睡前怎样交代一项研究</a><a href="return.html"><small>04</small>什么情况值得叫醒你</a><a href="defend.html"><small>05</small>醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html" aria-current="page">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>十分钟盲审
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/practice/challenge.md">Markdown 原文 ↗</a></div>
+<h1>什么时候可以把工作交出去</h1>
+<details class="jump"><summary>本页目录</summary><a href="#s1">甲　听得出先后吗</a><a href="#s2">乙　能不能少请一个人标注</a><a href="#s3">丙　小程序今天能自己跑吗</a><a href="#s4">丁　一次改进能否用于所有拍摄环境</a><a href="#s5">先写下你的回答，再看解析</a><a href="#s6">给自己定一个交接范围</a></details>
+<p>先不看下方解析。每题写下你的判断、原始记录里最该检查的一处，以及哪一种结果会让你改变决定。四道题里有一项可以按限定范围直接交由程序执行。</p>
+<p>以下情境和数字均为教学构造。</p>
+<h2 id="s1">甲　听得出先后吗</h2>
+<p>实验室从 12 段录音中各取出两种声音，每组做成铃声在前、鼓声在前两条。系统在 24 条中答对了 18 条。报告说模型完整答对了 9 组。</p>
+<p>只凭这两个总数，你能确认报告中的组数吗？试着写出两个不同的分配办法，让单条成绩都保持 18 条。</p>
+<h2 id="s2">乙　能不能少请一个人标注</h2>
+<p>一项图像实验先用 1,000 张人工分类的图训练模型，再从另一批图中取 30 张带答案的图，训练最后一个分类器。报告说整个方法只需要 30 张人工标注的图。</p>
+<p>哪些信息缺了？如果研究者只想衡量最后一步要用多少标签，你会怎样改写？</p>
+<h2 id="s3">丙　小程序今天能自己跑吗</h2>
+<p>一个只读程序把同一版本的 50 份公开讲义转换成文本，按已登记的文件编号检查份数和逐份校验值。研究者用三份样本独立比对过输出，并证实缺一份、重复一份或出现空白时程序会停止。源文件保留，输出可以重建。今天的目标只是在同样环境中重新生成这一批已经核对过的文本副本。</p>
+<p>你会让它独立执行吗？如果下周要加入带公式的扫描件，答案会怎样变化？</p>
+<h2 id="s4">丁　一次改进能否用于所有拍摄环境</h2>
+<p>一个识别程序在人工制作的视频上，平均定位偏差从 5 像素降到 2 像素。在四段另外拍摄的视频上，偏差从 10 像素降到 9 像素。只使用上一时刻位置的简单程序在这四段上平均偏差为 8 像素。偏差越小越好。</p>
+<p>报告说新方法已经是实拍条件下最准确的选择。哪些比较你接受，哪些还需要证据？</p>
+<h2 id="s5">先写下你的回答，再看解析</h2>
+<details>
+<summary>展开甲的解析</summary>
+<p>如果 9 组全对，3 组全错，总数是 18。也可以是 6 组全对、6 组各对一次，总数同样是 18。每一组最多贡献两次正确，每组先分配一次正确也只用掉 12 次。因此完整答对的组数最少为 6，最多为 9。只凭总数不能确定恰好有 9 组。先要回带组号的逐条回答。</p>
+</details>
+<details>
+<summary>展开乙的解析</summary>
+<p>先前训练已经使用 1,000 张带标签的图，后续又从另一批取 30 张。如果两批不同，整个方法至少涉及 1,030 张已标注图。若早期模型可直接获得，可以把本次新增标注与整个训练过程用过的标注分开写。合适的说法是，在已有模型固定的条件下，最后的分类器用了 30 张带标签的图。是否可以少请一个人还需要标注用时与审核工作量。</p>
+</details>
+<details>
+<summary>展开丙的解析</summary>
+<p>可以让它在限定范围内独立执行。这个任务输入固定、可以检查、失败能暂停、输出能重建。它只负责重新生成副本。加入公式扫描件后，需要人工先选几页核对公式、上下标、阅读顺序和漏行，再建立适用于新输入的检查。校验值一致只能说明与指定版本一致。</p>
+</details>
+<details>
+<summary>展开丁的解析</summary>
+<p>相对旧版，新版在合成材料上少偏 3 像素，在四段实拍上平均少偏 1 像素。这四段里简单程序的平均偏差还少 1 像素。应检查逐段差异和拍摄来源，避免把少数片段的平均变化写成对全部实拍场景的判断。</p>
+</details>
+<h2 id="s6">给自己定一个交接范围</h2>
+<p>如果你在没有提示时能找出甲的两种分法、乙遗漏的训练信息、丙允许独立执行的条件和丁需要保留的比较，下一步可以挑一项低风险工作试交接。再换一个实际任务，亲手制作一份可靠样本和一份有缺陷的副本，让自动检查分别通过和拦下它们。</p>
+<p>如果你把丙也全部退回，试着写出你究竟还缺哪一项证据。能接纳一份范围明确的正确结果，也是独立判断的一部分。</p>
+<p><a href="practice.html">开始第一章</a>　·　<a href="handoff.html">复制交接单</a></p>
+
+<nav class="turn"><a href="defend.html">← 醒来后如何为结果答辩</a><a href="reproduce.html">复算指南 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

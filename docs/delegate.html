@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>睡前怎样交代一项研究 · 大眠理论</title>
+<meta name="description" content="先交出两组数据，看程序遇到缺项会怎么做。">
+<meta name="theme-color" content="#faf9f5">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>五章讲义</h2><a href="practice.html"><small>01</small>哪些能力值得亲自练</a><a href="wait.html"><small>02</small>今天动手，还是等下一代模型</a><a href="delegate.html" aria-current="page"><small>03</small>睡前怎样交代一项研究</a><a href="return.html"><small>04</small>什么情况值得叫醒你</a><a href="defend.html"><small>05</small>醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>第三章
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/chapters/03-delegate.md">Markdown 原文 ↗</a></div>
+<h1>睡前怎样交代一项研究</h1>
+<details class="jump"><summary>本页目录</summary><a href="#s1">3.1　写清明早要作出的决定</a><a href="#s2">3.2　亲手走两对，再交出剩余部分</a><a href="#s3">3.3　怎样分配给一个或多个智能体</a><a href="#s4">3.4　人离开前，先让任务失败一次</a><a href="#s5">本章练习</a></details>
+<blockquote>
+<p>明早你需要一张能用于决策的表。程序半夜发现一个模型漏答了一条视频。它应该继续、停下，还是自行补一个答案？</p>
+</blockquote>
+<p>你可以把这章当作一次排练。全程使用本项目提供的教学数据，不调用外部模型，也无需让电脑整夜运行。先用两对视频检验交接是否清楚，再处理其余样本。</p>
+<h2 id="s1">3.1　写清明早要作出的决定</h2>
+<p>“看看新版有没有进步”会让执行者自行选择进步的含义。假如你关心动作顺序，就要在看结果前写清楚以下内容。</p>
+<p><strong>研究问题</strong>　给模型看同一组动作的两种顺序，它能否两次都判断正确？换新版后，这种表现怎样变化？</p>
+<p><strong>材料</strong>　20 组动作，每组生成两条视频。红色在前和蓝色在前各一条。两版模型收到相同的输入。教学表在<a href="pairs.csv">这里</a>，其中已经写好两版模型的回答。</p>
+<p><strong>主比较</strong>　对每一组，两个回答都正确才记为这组通过。单条答对比例也要报告，因为它回答了另一项实际需求。</p>
+<p><strong>不得自行改变的内容</strong>　题目、参考答案、分组方式和评分办法均在试跑之前固定。不能为了让结果好看而删去某种顺序、替换模型、反复提问直到答对。</p>
+<p><strong>明早的决定</strong>　若新版只提高单条成绩，保留两项结果，暂缓用它替代当前的成对测试方案。若两项都改善，先核查差异来自哪些样本，再考虑用未见过的数据复测。</p>
+<p>现在，执行者有了明确的工作终点。生成更长的解释、额外再测五个模型，都不会自动让这个任务做得更好。</p>
+<h2 id="s2">3.2　亲手走两对，再交出剩余部分</h2>
+<p>打开数据表，找到编号 17 和 18。红、蓝表示先按的按钮颜色。为了便于程序读取，文件里分别写作 red 和 blue。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>组号</th>
+<th>实际先按</th>
+<th>旧版回答</th>
+<th>新版回答</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17</td>
+<td>红</td>
+<td>红</td>
+<td>红</td>
+</tr>
+<tr>
+<td>17</td>
+<td>蓝</td>
+<td>蓝</td>
+<td>红</td>
+</tr>
+<tr>
+<td>18</td>
+<td>红</td>
+<td>蓝</td>
+<td>红</td>
+</tr>
+<tr>
+<td>18</td>
+<td>蓝</td>
+<td>红</td>
+<td>红</td>
+</tr>
+</tbody>
+</table></div>
+<p>先遮住答案，拿纸算两遍。第一次只数每条是否答对。第二次在每个组号旁边写下两次是否都答对。</p>
+<p><strong>手算结果</strong>　旧版和新版都答对 2 条。旧版有 1 对全对，新版有 0 对全对。第 18 对中，旧版两次都答反了，新版两次都选红色。</p>
+<p>把这四行作为交接前的检查。程序如果把两版评价为成对表现相同，先查看它有没有把两次命中分别计成两组。程序如果说新版更好，检查它是否只保留了第 18 组。</p>
+<p>另一项检查更重要。拿一份数据副本删去第 17 组的第二条。系统应当告诉你缺少了哪一条，并停止给出正式比较。若某个模型确实收到了输入却拒绝回答，就在原位置保留拒答标记。本课把拒答计作未答对，同时单独报告次数。<strong>没有收到记录和有记录的拒答，对应两种不同的事实。</strong></p>
+<h2 id="s3">3.3　怎样分配给一个或多个智能体</h2>
+<p>这里把能根据任务说明调用工具、检查返回结果并继续执行的软件称为智能体。批量计分只需要规则明确的程序。需要读懂多种文件、定位差异、解释失败原因时，智能体可以帮助人处理这些变化。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>它收到什么</th>
+<th>它应交出什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>执行者</td>
+<td>只读原始记录、评分规则</td>
+<td>逐条判断、分组统计、无法处理的记录</td>
+</tr>
+<tr>
+<td>独立检查者</td>
+<td>同一份原始记录和事先写好的手算样例</td>
+<td>独立计算的结果、与执行者不一致的组号</td>
+</tr>
+<tr>
+<td>研究者</td>
+<td>双方记录、原始输入和此前的决定</td>
+<td>准许使用的结论和暂时保留的问题</td>
+</tr>
+</tbody>
+</table></div>
+<p>先让检查者看原始材料，等它写下结果后再展示执行者的解释。两名智能体照抄同一段程序，可能一起漏掉同一个问题。我们还可以用不同的方法复核总数。一个程序逐条累加，另一个按两次全对、只对一次、全错三类分别计数，再用两倍全对组数加上只对一次的组数还原单条命中数。</p>
+<p>如果你想知道多加一个智能体是否值得，先给同一批副本各放入一处已知问题。在相同的总时间和费用限制下，比较单个执行者、执行者加独立检查者，以及简单校验程序能找出几处问题。再记下它们把几份完好数据误报为异常。不要只比输出了多少页。</p>
+<h2 id="s4">3.4　人离开前，先让任务失败一次</h2>
+<p>我们可以在几分钟内演练一次长任务。</p>
+<ol>
+<li>把原始输入设为只读，写到新的输出目录。在接近实际运行的环境中处理两组数据，确认读写权限和剩余资源。</li>
+<li>运行到一半，模拟中断。重新开始时，从最后一条已核对的记录继续。检查已经完成的工作有没有重复计费、重复计数。</li>
+<li>让一项任务缺少输入。程序可以继续核对其他组，完整比较必须等缺项解决之后再给出。不得自动扩大文件访问范围。</li>
+<li>让程序面对达到费用上限、需要对外发送或覆盖原数据的情形。它应保存当前进度并等待授权。课程里的本地计分程序只读输入并打印结果，不会执行这些外部动作。</li>
+</ol>
+<p>长任务的质量可以从三个方面评价。交付了多少符合标准的工作，漏掉了哪些问题，第二天人花了多少时间核验和返工。程序完成后主动停止是合理行为。若它十分钟就交出了可信的完整结果，没有理由要求它继续忙到天亮。</p>
+<h2 id="s5">本章练习</h2>
+<p>复制<a href="handoff.html">交接单</a>，用自己的日常任务填一遍。把交接单交给一位同学，请他指出哪两处还需要猜你的意图。没有同学时，让 AI 只提出它无法判断的问题，先别让它动手。</p>
+<p><strong>交付物</strong>包括一份写好的交接单、两组手算结果、一条能够触发停止的测试记录。可以用<a href="reproduce.html">复算指南</a>中的本地程序检查本章示例。中断恢复和费用管理需要在你实际使用的任务系统中另行演练。</p>
+
+<nav class="turn"><a href="wait.html">← 今天动手，还是等下一代模型</a><a href="return.html">什么情况值得叫醒你 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

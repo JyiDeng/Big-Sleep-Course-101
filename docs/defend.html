@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>醒来后如何为结果答辩 · 大眠理论</title>
+<meta name="description" content="从四十条预测出发，解释两个相反的排名。">
+<meta name="theme-color" content="#faf9f5">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>五章讲义</h2><a href="practice.html"><small>01</small>哪些能力值得亲自练</a><a href="wait.html"><small>02</small>今天动手，还是等下一代模型</a><a href="delegate.html"><small>03</small>睡前怎样交代一项研究</a><a href="return.html"><small>04</small>什么情况值得叫醒你</a><a href="defend.html" aria-current="page"><small>05</small>醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>第五章
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/chapters/05-defend.md">Markdown 原文 ↗</a></div>
+<h1>醒来后如何为结果答辩</h1>
+<details class="jump"><summary>本页目录</summary><a href="#s1">5.1　先查清楚四十条视频从哪里来</a><a href="#s2">5.2　两件看起来很接近的事，需要不同的证据</a><a href="#s3">5.3　怎样保留一次改变判断的过程</a><a href="#s4">5.4　关掉 AI，试着回答五个追问</a><a href="#s5">本章练习</a></details>
+<blockquote>
+<p>昨晚你让程序比较两版模型。今天它报告新版多答对两条。隔壁同学却说，新版少通过了一组。两个人能同时算对吗？</p>
+</blockquote>
+<p>先在纸上写出你愿意向别人报告的结论，再读下去。这一章用一张完整的预测表，练习从原始记录走到研究判断的每一步。</p>
+<h2 id="s1">5.1　先查清楚四十条视频从哪里来</h2>
+<p>本课用的是<a href="pairs.csv">人为构造的预测表</a>。每版模型各回答 40 条。每组的两个顺序由同样的动作片段生成，因此我们有 20 个成对的比较单位。同一组内的两条记录有共同来源。</p>
+<p>先数每一类，再看总分。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>组号</th>
+<th>组数</th>
+<th>旧版每组答对几条</th>
+<th>新版每组答对几条</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01 到 16</td>
+<td>16</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>17</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>18 到 20</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>旧版单条答对 16 × 2 ＋ 1 × 2 ＋ 3 × 0 ＝ 34 条。新版单条答对 16 × 2 ＋ 1 × 1 ＋ 3 × 1 ＝ 36 条。给 40 条视频逐条计分，正确率从 85% 提高到 90%。</p>
+<p>再按事先约定的研究问题计算。一组里的两条都答对才通过。旧版通过前 17 组，新版通过前 16 组。给 20 组逐组计分，通过率从 85% 降到 80%。</p>
+<p>新版在最后三组分别多答对一条，却仍然没有完整答对其中任何一组。第 17 组少答对的一条，恰好让它失去了一整组。这就解释了两个比例为什么朝相反方向变化。</p>
+<h2 id="s2">5.2　两件看起来很接近的事，需要不同的证据</h2>
+<p>如果你要把一堆独立视频逐条标注，每答对一条的价值相同，那么新版在这张表上多提供了两个正确答案。至于能否节约人工，还要实测复核每种答案要花多少时间。</p>
+<p>如果你在研究模型对动作顺序的判断，那么调换顺序后能否分别答对更贴近原问题。在这 20 组里，只有第 17 组的成对通过状态发生变化。<strong>这一次比较相差一组。</strong> 你可以准确报告这件事。要判断新版在新的动作和物体上是否稳定退步，还要收集独立材料。</p>
+<p>再进一步，能否由 16 对全对推出模型理解了时间先后？考虑一个只识别第一个按钮颜色的程序。它完全可能拿到 20 对全对，却无法回答一段长视频里两个指定事件谁在先。我们现在可以把模型的表现描述为在这组二选一视频中识别首先出现的颜色。要检验更宽的问题，应加入无关开场动作，或者要求模型在多个事件中选择指定的两个。</p>
+<h2 id="s3">5.3　怎样保留一次改变判断的过程</h2>
+<p>汇报中最有价值的一页，往往是你为什么改变了下一步安排。可以按时间写成四句。</p>
+<ol>
+<li>我们关心模型在两种相反顺序下能否分别答对，事先约定用成对通过率决定是否扩大测试。</li>
+<li>逐条统计显示，新版多答对两条。核对原始配对后，我们发现新版少通过一组。</li>
+<li>变化集中在第 17 到第 20 组。两个分数分别反映逐条标注需求和同时答对两种顺序的需求。</li>
+<li>这批材料没有显示新版改善了成对通过率。我们会先检查第 17 组，随后用独立动作片段复测，暂不把差异解释成稳定的能力变化。</li>
+</ol>
+<p>如果你最初只约定了单条成绩，看完数据才想到成对比较，请保留这个顺序。可以写成“我们先按单条统计，随后在检查失败样本时增加了成对分析。新发现需要在下一批材料中单独检验。”</p>
+<p>没有运行的测试写在计划里。失败和未完成的测试写明具体原因。程序运行了八小时、生成了很多文字，都不能单独证明研究问题已经得到回答。</p>
+<h2 id="s4">5.4　关掉 AI，试着回答五个追问</h2>
+<p>请同学随机选一个问题。先自己口头回答，再回到材料核对。</p>
+<ol>
+<li><strong>如果只允许我看四条记录，你会给我看哪四条？</strong> 第 17 和 18 组。它们能展示成对通过的损失和单条命中的增加怎样同时发生。要解释总变化，还应说明第 19、20 组与第 18 组相同。</li>
+<li><strong>为什么不能把 40 条当作 40 次独立的拍摄？</strong> 同一组重复使用了同两段素材。若不同组又共享拍摄来源，实际独立来源还会更少。</li>
+<li><strong>如果 AI 自动删除了一条拒答，能继续用原先的分母吗？</strong> 应先恢复原记录，并按事先规定处理。如果无法确认是拒答还是没有实际运行，就报告缺失，暂停完整比较。</li>
+<li><strong>AI 做了什么，你做了什么？</strong> 可以具体说明谁预先选定了指标、谁运行了评测、谁复查了原记录。实际项目还要查看所在机构或投稿渠道的要求。</li>
+<li><strong>哪一种结果会使你改变判断？</strong> 如果在独立拍摄、事先确定的测试中，新版持续提高成对通过率，且变化不依赖文件名或第一帧提示，就有理由重新评估换用它的决定。</li>
+</ol>
+<h2 id="s5">本章练习</h2>
+<p>有人给出第三版的成绩。它在 20 对中有 18 对全对，另两对全错。</p>
+<p>请先算出它的单条正确率，再解释它与第二版有什么区别。写一段三句话的答辩，依次说明观察、可能原因和下一步。不要把可能原因写成已经完成的验证。</p>
+<p><strong>参考答案</strong>　第三版答对 36 条，和第二版一样，单条正确率都是 90%。第三版有 18 对全对，第二版只有 16 对。第三版的四次答错集中在两组，第二版分散在四组。仅看分布还不知道造成这种差异的原因。</p>
+<p><strong>交付物</strong>是一份<a href="review.html">早晨复核单</a>和一段可以不看 AI 回答的独立说明。完成后，再做一次<a href="challenge.html">盲审练习</a>，把方法带到新情境里。</p>
+
+<nav class="turn"><a href="return.html">← 什么情况值得叫醒你</a><a href="challenge.html">十分钟盲审 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

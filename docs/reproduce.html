@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复算指南 · 大眠理论</title>
+<meta name="description" content="用 Python 复算分数，给程序制造四种情况。">
+<meta name="theme-color" content="#faf9f5">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>五章讲义</h2><a href="practice.html"><small>01</small>哪些能力值得亲自练</a><a href="wait.html"><small>02</small>今天动手，还是等下一代模型</a><a href="delegate.html"><small>03</small>睡前怎样交代一项研究</a><a href="return.html"><small>04</small>什么情况值得叫醒你</a><a href="defend.html"><small>05</small>醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html" aria-current="page">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>练习与资料
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/practice/README.md">Markdown 原文 ↗</a></div>
+<h1>用四十条记录复算两个分数</h1>
+<details class="jump"><summary>本页目录</summary><a href="#s1">先看一条记录</a><a href="#s2">在项目根目录运行</a><a href="#s3">给程序制造四种情况</a><a href="#s4">它检查不到什么</a></details>
+<p>本练习仅使用随课教学表和 Python 标准库。你可以直接读表手算，或者下载完整项目，用 Python 3.9 或更新版本运行以下命令。计分过程不使用网络，也不会修改输入文件。</p>
+<h2 id="s1">先看一条记录</h2>
+<p><a href="pairs.csv">示例表</a>的每一行代表一条视频。组号从 01 到 20。每一组必须有红色在前和蓝色在前各一条。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>列名</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pair</td>
+<td>研究者提前分配的组号。同一组使用相同的两段素材</td>
+</tr>
+<tr>
+<td>first</td>
+<td>实际先按的按钮颜色，red 为红色，blue 为蓝色</td>
+</tr>
+<tr>
+<td>old</td>
+<td>旧版回答</td>
+</tr>
+<tr>
+<td>new</td>
+<td>新版回答</td>
+</tr>
+</tbody>
+</table></div>
+<p>回答只能为 red、blue 或 abstain。最后一个词表示模型收到问题后明确拒答，本课把它保留在分母里并另报次数。缺行、空白和重复行会阻止程序给出完整比较。</p>
+<h2 id="s2">在项目根目录运行</h2>
+<pre><code class="language-sh">python3 practice/score.py
+python3 -m unittest discover -s practice -p 'test_*.py' -v
+</code></pre>
+<p>你会看到下面的结果。</p>
+<pre><code class="language-text">旧版　单条 34/40（85.0%）　成对 17/20（85.0%）　拒答 0 条
+新版　单条 36/40（90.0%）　成对 16/20（80.0%）　拒答 0 条
+答对条数变化的组　17、18、19、20
+成对通过状态变化的组　17
+</code></pre>
+<p>试着解释为什么最后两行的组号不一样。完成以后再读<a href="defend.html">第五章</a>。</p>
+<h2 id="s3">给程序制造四种情况</h2>
+<p>请复制一份表，放在自己新建的 private 目录里，取名为 trial.csv。每次从原件重新复制，只做表里的一项改动。用纯文本编辑器可以保留组号开头的零。</p>
+<pre><code class="language-sh">python3 practice/score.py private/trial.csv
+</code></pre>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>每次只改这一处</th>
+<th>执行前你应该预期什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>删掉第 17 组蓝色在前的记录</td>
+<td>指出 17 组缺项，暂停比较</td>
+</tr>
+<tr>
+<td>把第 1 组第二行改成第一行的副本</td>
+<td>总行数仍然是 40，程序会报告重复</td>
+</tr>
+<tr>
+<td>把第 1 组红色在前的新版回答改为 abstain</td>
+<td>新版答对 35 条、通过 15 组、明确拒答 1 条</td>
+</tr>
+<tr>
+<td>把第 17 组蓝色在前的新版回答改为 blue</td>
+<td>新版答对 37 条、通过 17 组</td>
+</tr>
+</tbody>
+</table></div>
+<p>程序成功时返回 0。输入不合格时返回 2，程序只提示需要处理的问题，暂停输出成绩表。</p>
+<h2 id="s4">它检查不到什么</h2>
+<p>程序只知道组号和表内答案。若两条视频的实际内容相同，或制表时就把正确颜色写反了，它仍可能顺利计算。要检验这些问题，需要回到原视频和独立制作的答案清单。本项目只提供教学回答表，没有声称真实调用过任何视频模型。</p>
+<p>如果要缩小练习规模，可以在运行前约定取前两组，再对这四行副本使用 <code>--pairs 2</code>。不要为了让缺项通过检查而临时调小组数。</p>
+
+<nav class="turn"><a href="challenge.html">← 十分钟盲审</a><a href="handoff.html">离开前的交接单 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

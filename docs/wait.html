@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今天动手，还是等下一代模型 · 大眠理论</title>
+<meta name="description" content="同时计算完成时间和错过期限的可能性。">
+<meta name="theme-color" content="#faf9f5">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>五章讲义</h2><a href="practice.html"><small>01</small>哪些能力值得亲自练</a><a href="wait.html" aria-current="page"><small>02</small>今天动手，还是等下一代模型</a><a href="delegate.html"><small>03</small>睡前怎样交代一项研究</a><a href="return.html"><small>04</small>什么情况值得叫醒你</a><a href="defend.html"><small>05</small>醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>第二章
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/chapters/02-wait.md">Markdown 原文 ↗</a></div>
+<h1>今天动手，还是等下一代模型</h1>
+<details class="jump"><summary>本页目录</summary><a href="#s1">2.1　先测自己，再测工具</a><a href="#s2">2.2　把等待的两种结果都算进去</a><a href="#s3">2.3　今天先做哪些事，换工具以后还能用</a><a href="#s4">2.4　平均更快，仍然可能错过交付</a><a href="#s5">本章练习</a></details>
+<blockquote>
+<p>一项工作现在做需要十天。四天后可能会有一款新工具，只要三天就能做完。你愿意等吗？</p>
+</blockquote>
+<p>先写下两个回答。假如项目没有固定的截止日期，你会怎么做？假如第十天必须提交，你又会怎么做？</p>
+<p>这一章的所有天数都是教学假设。你可以在<a href="index.html#lab">互动实验</a>中修改等待天数、新版可用的概率和截止日期。</p>
+<h2 id="s1">2.1　先测自己，再测工具</h2>
+<p>上一次，你花三小时整理完一份实验结果。这一次只花了一个小时。是自己熟练了，还是工具进步了？也有可能第二份结果恰好更容易整理。</p>
+<p>做一个小规模的比较。准备几组难度接近的新任务，每组都有可独立核对的答案。把日常能用的工具、允许查阅的资料和质量要求写在记录表里。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>你想了解什么</th>
+<th>保持什么相同</th>
+<th>改变什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人学得怎样</td>
+<td>评价方法、难度、可用资料</td>
+<td>在不同日期独立做没见过的题</td>
+</tr>
+<tr>
+<td>模型进步多少</td>
+<td>同一批输入、提问方式、工具权限、评分规则</td>
+<td>模型版本</td>
+</tr>
+<tr>
+<td>合作省了多少力</td>
+<td>交付标准、题目难度、时间上限</td>
+<td>独立完成或在 AI 帮助下完成</td>
+</tr>
+</tbody>
+</table></div>
+<p>人反复做原题可能记住答案。模型比较则要保留一组未用于改提示词的共同试题。想画三条曲线时，可以用同一套评分标准，分别记录个人、模型和人机合作的表现，同时附上日期、个人练习时间和版本。横轴单位不同的两幅图不能直接相交。</p>
+<p>还有一种常见遗漏。AI 二十分钟就能生成一份报告，但你花了三十五分钟解释任务、七十分钟核对和十五分钟返工。你投入了 120 分钟。如果过去独立做要 100 分钟，这次合作多占用了你 20 分钟。程序运行时你能否去做别的事，会影响交付时间，却不会把那 120 分钟变短。</p>
+<h2 id="s2">2.2　把等待的两种结果都算进去</h2>
+<p>假设今天是第零天，项目开始后就不能中途换方案。新版是否可用，要到第四天才知道。这里的可用包含能够实际访问、价格可接受、质量通过事先约定的测试。假设试用所需时间已经算入这四天。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>方案</th>
+<th>等待</th>
+<th>之后还要做多久</th>
+<th>何时完成</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>立即开始</td>
+<td>0 天</td>
+<td>10 天</td>
+<td>第 10 天</td>
+</tr>
+<tr>
+<td>等到新版可用</td>
+<td>4 天</td>
+<td>3 天</td>
+<td>第 7 天</td>
+</tr>
+<tr>
+<td>等到第四天仍要用旧办法</td>
+<td>4 天</td>
+<td>10 天</td>
+<td>第 14 天</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果上述情形重复十次，其中六次新版可用，四次仍要用旧办法，那么平均完成时间为</p>
+<p><strong>（6 × 7 ＋ 4 × 14）÷ 10 ＝ 9.8 天。</strong></p>
+<p>把新版可用的概率记为 p。平均完成时间就是 7p ＋ 14（1 − p），也就是 14 − 7p。要比第十天早完成，必须有 14 − 7p 小于 10。因此 p 必须大于 4/7，约为 57.14%。</p>
+<p>这条分界线只适用于这些条件。这里的 60% 是假设值。没有过去的记录时，可以同时计算 20%、60% 和 90% 三种情况，看选择会不会改变。</p>
+<h2 id="s3">2.3　今天先做哪些事，换工具以后还能用</h2>
+<p>回到红蓝按钮的测试。拍好动作、核对正确答案、确定哪两个视频属于同一对，这些事情用哪个模型都要做。针对某个旧接口反复修改输入文件，换模型后可能要重做。</p>
+<p>假设十天的旧方案和三天的新方案里，都包含相同的两天准备工作。它们可以提前做，使用新版时直接沿用。在等待的四天中，先拿出两天完成准备。</p>
+<ul>
+<li>新版可用。第四天开始只剩 3 − 2 ＝ 1 天，第五天完成。</li>
+<li>新版不可用。第四天开始只剩 10 − 2 ＝ 8 天，第十二天完成。</li>
+<li>可用概率为 60% 时，平均在 0.6 × 5 ＋ 0.4 × 12 ＝ 7.8 天完成。</li>
+</ul>
+<p>这个选择比单纯等待更早交付，也占用了两天原本可以自由安排的时间。如果准备工作会被新版废弃，或者这两天要用于别的紧急项目，就要重新计算。</p>
+<p>一般地，提前准备能缩短的日历时间，等于<strong>等待时间与可提前完成的共用时间中较小的一个</strong>。例如新版明天就能确认，两天共用工作只来得及提前一天。</p>
+<p>Liu 和 Zheng 在<a href="https://arxiv.org/abs/2612.38354">《The Big Sleep Theory》预印本</a>中区分了换模型后能继续受益的工作和依赖当前模型的工作。作者用 34 组历史价格变化模拟启动策略，假定开工前相同能力的使用价格减半时，项目所需时间也减半。真实项目里，拍摄视频或等人核对数据的时间可能完全不变。读者可以在<a href="https://arxiv.org/html/2612.38354v1#S4">原文第四节</a>检查这些前提。上面的三方案计算采用了更简单的两种结果。</p>
+<h2 id="s4">2.4　平均更快，仍然可能错过交付</h2>
+<p>假如第十天必须交付，三种策略有什么区别？</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>策略</th>
+<th>平均完成时间</th>
+<th>第十天结束前能交付的概率，含当天</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现在开始</td>
+<td>10 天</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>等四天</td>
+<td>9.8 天</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>准备两天再等</td>
+<td>7.8 天</td>
+<td>60%</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果错过答辩时间就要下学期再申请，提前两天的价值很难抵消一次延期。按照题设，只有现在开始能保证按时交付。若可以并行保留旧方案，或者中途允许切换，那就是新的选择，需要把重复劳动也算进去。</p>
+<p>另一个常被忽略的因素是反馈。自己今天先看两段视频，也许马上就会发现文件名包含答案。如果你等到第四天才看，四天之后仍然需要重新制作数据。对这类工作，先做一次很小的检查可能比准确猜中发布日期更有价值。</p>
+<h2 id="s5">本章练习</h2>
+<p>把你的任务写成三列，分别列出所有方案共用的工作、只对当前工具有用的工作，以及现在动手就能提前发现的问题。</p>
+<p>然后把例子中的等待时间改为六天，其他条件保持不变。先手算，再到<a href="index.html#lab">互动实验</a>核对。</p>
+<p><strong>参考答案</strong>　单纯等待有两种结果，第九天或第十六天完成，平均 11.8 天。提前做两天准备，平均 9.8 天。若仍要求第十天交付，后两种策略都只有 60% 的机会按时完成。</p>
+<p><strong>交付物</strong>是一份有日期的决定。写明现在开始的部分、暂时等待的部分、最晚恢复旧方案的时间，以及出现什么证据后你会改变计划。</p>
+
+<nav class="turn"><a href="practice.html">← 哪些能力值得亲自练</a><a href="delegate.html">睡前怎样交代一项研究 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

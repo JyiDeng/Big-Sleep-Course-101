@@ -1,0 +1,31 @@
+# 创作说明与参考资料
+
+## 向目录图的创作者致谢
+
+这门课起于一张题为《大眠理论》的中文目录图。发起人通过微信转发看到了它。创作者用一本想象中的教材，把模型更新、等待、人机分工和科研答辩放进了同一场讨论。这一构思启发了课程的名称和选题，谨向原图创作者致谢。
+
+截至 2026 年 12 月 26 日，我们还没有核实作者署名及公开首发地址。转发记录没有提供原始链接，现有文件没有作者信息，公开检索与 Google Lens 的完全匹配搜索也未找到能确认作者的页面。最早找到的转载和创作者本人的发布需要分开核对。
+
+如果你见过原帖，欢迎[提供公开链接](https://github.com/JyiDeng/Big-Sleep-Course-101/issues)。请尽量注明发布日期、页面上能看到的作者署名，以及判断创作者身份的依据。请勿提交私人聊天截图、联系方式和未获许可的图片。核实后会在首页和本页补充作者希望使用的署名与链接。
+
+本项目由 JyiDeng 发起，使用 AI 辅助整理、写作、编程和测试。课程的论证、练习、教学数据和网页均为本项目另行制作。这里没有收录原图，课程与下列研究团队各自独立。图像作者、研究论文作者和课程编写者是三个需要分别核实的身份。
+
+## 可以回到哪些原始材料
+
+1. **亲自练习与技能形成**。Judy Hanwen Shen 和 Alex Tamkin 的 [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) 研究了初次接触 Python 异步编程库 Trio 的开发者。第一章使用[论文主实验](https://arxiv.org/html/2601.20245v1#S5.SS2)的样本数、测验分差和时间比较。该实验没有直接比较本课程介绍的交接办法。
+2. **何时推迟工作**。Zhiyang Liu 和 Rui Zheng 的 [The Big Sleep Theory](https://arxiv.org/abs/2612.38354) 讨论模型进步、已有工作的复用和项目启动时机。第二章介绍其研究问题和历史价格模拟的假设。十天项目和第四天更新的例子由本课程另行构造。论文作者与目录图作者之间的关系尚无证据可查。
+3. **分配研究任务**。Claude Academy 的 [AI Fluency for Scientists](https://academy.claude.com/courses/ai-fluency-for-scientists) 提供科研场景练习。可以对照[第 17 课](https://academy.claude.com/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai)讨论研究者在哪一步参与。
+4. **评估版本更新**。上述课程的[第 37 课](https://academy.claude.com/courses/ai-fluency-for-scientists/build-a-small-benchmark)与[第 39 课](https://academy.claude.com/courses/ai-fluency-for-scientists/decide-what-each-score-would-change)分别介绍怎样用自己的任务测试模型，以及怎样预先约定何种结果会改变做法。
+5. **让任务可以暂停**。LangChain Academy 的 [LangGraph Essentials](https://academy.langchain.com/courses/langgraph-essentials-python) 第 5 讲介绍程序如何中断并让人参与。第四章可独立学习，无需安装这个框架。
+
+## 哪些数字属于教学情境
+
+红蓝按钮、作业用时、更新概率、计算预算、故障记录和盲审案例均为教学构造。数据文件记录的是预设回答，不对应任何厂商的测评，也没有使用私人实验记录。课程没有给出医学上的睡眠建议。
+
+## 如何署名
+
+例如可以写成下面这段话，并把末句换成你的实际改动。
+
+> 本材料改编自 JyiDeng 与贡献者的[《大眠理论》](https://github.com/JyiDeng/Big-Sleep-Course-101)，原讲义采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。本次改编将视频测试换成了文献审阅任务。
+
+课程授予的许可仅适用于有权授权的内容。引用的原论文、第三方课程、图像和各方标识按各自的条件使用。代码许可请见 [MIT 全文](LICENSE-CODE)。

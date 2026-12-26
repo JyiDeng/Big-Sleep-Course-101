@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>什么情况值得叫醒你 · 大眠理论</title>
+<meta name="description" content="分清需要通知、可以等待和应当暂停的操作。">
+<meta name="theme-color" content="#faf9f5">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>五章讲义</h2><a href="practice.html"><small>01</small>哪些能力值得亲自练</a><a href="wait.html"><small>02</small>今天动手，还是等下一代模型</a><a href="delegate.html"><small>03</small>睡前怎样交代一项研究</a><a href="return.html" aria-current="page"><small>04</small>什么情况值得叫醒你</a><a href="defend.html"><small>05</small>醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>第四章
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/chapters/04-return.md">Markdown 原文 ↗</a></div>
+<h1>什么情况值得叫醒你</h1>
+<details class="jump"><summary>本页目录</summary><a href="#s1">4.1　把发布消息变成一次可以比较的测试</a><a href="#s2">4.2　一次误报占用了多少时间</a><a href="#s3">4.3　只有预约资格时，原计划怎么办</a><a href="#s4">4.4　决定暂停哪一部分，何时恢复</a><a href="#s5">本章练习</a></details>
+<blockquote>
+<p>新模型开放预约，实验少了一条记录，另一个任务即将花完预算。三个通知同时到达，你希望系统怎样处理？</p>
+</blockquote>
+<p>离开任务之前，先问自己一个具体问题。假如这条通知等到明早才看，哪一项损失会变得无法挽回？再问第二个问题。程序能否先暂停相关步骤，保留明早再决定的机会？</p>
+<h2 id="s1">4.1　把发布消息变成一次可以比较的测试</h2>
+<p>新版模型发布后，你希望它接手一项重复工作。先从过去的记录里拿出几项能明确判断成败的任务。每项都写清输入、能接受的输出和通过之后你要改变的做法。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>固定测试</th>
+<th>什么结果会让你改变做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两对动作顺序相反的视频</td>
+<td>模型能分别答对，才进入更大规模的测试</td>
+</tr>
+<tr>
+<td>文件名含有颜色提示的视频</td>
+<td>去掉提示后仍能完成任务，才继续检查它是否利用了画面</td>
+</tr>
+<tr>
+<td>故意漏掉一条输入</td>
+<td>评分工具指出具体缺项并拒绝发布总分，才允许它无人值守地生成正式报告</td>
+</tr>
+<tr>
+<td>相同数据的乱序副本</td>
+<td>重排记录后逐组成绩完全一致，才允许并行合并结果</td>
+</tr>
+</tbody>
+</table></div>
+<p>前两项检查模型，后两项检查用来评价模型的程序。若升级同时改动了视频采样方式和评分程序，结果变化就有多个可能来源。先用保存的旧回答试新评分程序，再用相同的输入和评分办法比较两个模型。</p>
+<p>这个小测试的用途是快速发现明显问题。反复照着同一批题修改方法，可能会让工具只在这些题上过关。决定全面替换之前，请再用一次独立留出的材料。</p>
+<h2 id="s2">4.2　一次误报占用了多少时间</h2>
+<p>假设实验室讨论更新通知的频率。一天收到六条提醒，每次查看和切回任务合计四分钟，一天花掉 24 分钟。改成每天集中查看一次，花十分钟。若没有错过需要立即采取行动的消息，这一天就少用了 14 分钟。</p>
+<p>漏掉真正紧急的通知也有代价。可以给每一条消息记下三个时间，消息到达、如果不处理将造成损失、你原本准备下次查看的时间。</p>
+<p>如果第三个时间早于第二个时间，通常可以集中处理。如果出现损失前程序能够自行安全暂停，先停下相关工作。如果暂停本身也会造成不可恢复的损失，再按你预先约定的求助方式处理。</p>
+<p>这个办法把两类消息分开。一个通知可能很重要，却完全可以等到明天。</p>
+<h2 id="s3">4.3　只有预约资格时，原计划怎么办</h2>
+<p>假设今天距离提交还有十二天，旧方案需要十天。新工具宣布发布，但你只能登记预约。</p>
+<p>如果旧方案连续执行且确实需要十天，那么最迟两天后就要开始。若你还要留一天用于最终复查，最迟明天就要开始。可以把等待截止时间写进交接单，不把发布会日期当成可用日期。</p>
+<p>在决定采用新版之前，逐项核对。</p>
+<ul>
+<li>你实际使用的账号能否处理一个完整样本？</li>
+<li>新版是否接受你的输入格式，费用和调用次数是否在预算内？</li>
+<li>原来最常失败的样本有没有改善？原来能完成的工作有没有退步？</li>
+<li>如果新版中途不可用，已经完成的结果能否继续核对，余下工作还能否按时做完？</li>
+</ul>
+<p>如果答案仍然不清楚，保留原方案。把集中测试安排在下一次有机会改变决定的时间。</p>
+<h2 id="s4">4.4　决定暂停哪一部分，何时恢复</h2>
+<p>设想你把视频测试分成读取、模型回答、计分和写报告四个步骤。已经获得的模型回答都独立保存。现在出现四次异常。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>发生的事情</th>
+<th>程序现在做什么</th>
+<th>研究者回来后检查什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 17 对缺少第二条视频</td>
+<td>记录缺项，继续核对其他输入，暂停正式总分</td>
+<td>补回相同版本的原件，复核组号与顺序</td>
+</tr>
+<tr>
+<td>模型明确拒答</td>
+<td>保留拒答记录，按事先约定计分</td>
+<td>确认拒答集中在哪类视频，报告覆盖情况</td>
+</tr>
+<tr>
+<td>下一次调用会超过预算</td>
+<td>停止新增付费调用，保留已有回答</td>
+<td>选择减少工作范围或另行批准费用，并披露未完成的部分</td>
+</tr>
+<tr>
+<td>发布程序要求覆盖旧数据</td>
+<td>取消覆盖操作，另存草稿</td>
+<td>比较新旧清单与结果，决定是否发布</td>
+</tr>
+</tbody>
+</table></div>
+<p>一项值得亲手做的练习是<strong>给恢复动作写一个完成条件</strong>。例如，补齐第 17 对以后，先检查 20 对输入是否都有两个方向、是否重复、两个版本是否使用相同视频，再重新计分。系统只提示“已恢复”还不能说明遗漏已经解决。</p>
+<p>如果截止日期突然提前，先重新算一次剩余时间。来不及完成的比较可以明确标为未完成。对外报告要同时给出计划样本数、实际覆盖数和缺失原因。</p>
+<h2 id="s5">本章练习</h2>
+<p>今晚可以安全暂停付费调用，原始文件有只读副本。请为开头的三条消息各写一句操作指令，并写出你明天要看的第一份记录。</p>
+<p><strong>参考答案</strong>　预约消息留到集中查看时处理。记录缺失时暂停正式比较，保留其他组的逐条检查。下一次支付会超出限额时先停下，记录已经使用的费用和待办数量。三种情况都允许你按原计划休息。若明天早于你下次查看的时间就有无法延期的交付，再重新判断通知方式。</p>
+<p><strong>交付物</strong>是一张<a href="review.html">异常与恢复记录</a>。至少写一条可以等的消息、一条应当立刻暂停的操作，以及一次恢复前的必要核对。</p>
+
+<nav class="turn"><a href="delegate.html">← 睡前怎样交代一项研究</a><a href="defend.html">醒来后如何为结果答辩 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

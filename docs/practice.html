@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>哪些能力值得亲自练 · 大眠理论</title>
+<meta name="description" content="用一个反例，检查自己是否能判断 AI 的回答。">
+<meta name="theme-color" content="#faf9f5">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>五章讲义</h2><a href="practice.html" aria-current="page"><small>01</small>哪些能力值得亲自练</a><a href="wait.html"><small>02</small>今天动手，还是等下一代模型</a><a href="delegate.html"><small>03</small>睡前怎样交代一项研究</a><a href="return.html"><small>04</small>什么情况值得叫醒你</a><a href="defend.html"><small>05</small>醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>第一章
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/chapters/01-practice.md">Markdown 原文 ↗</a></div>
+<h1>哪些能力值得亲自练</h1>
+<details class="jump"><summary>本页目录</summary><a href="#s1">1.1　把交付、学习和休息分开考虑</a><a href="#s2">1.2　先亲手做一次决定实验含义的操作</a><a href="#s3">1.3　怎样知道自己在学习</a><a href="#s4">1.4　什么工作可以整个交出去</a><a href="#s5">本章练习</a></details>
+<blockquote>
+<p>AI 明天就能独立完成今天的作业。你希望自己后天还能做什么？</p>
+</blockquote>
+<p>你请 AI 比较两版视频模型。第二天它交来一张表，旧版答对 34 条，新版答对 36 条，一共各测了 40 条。报告的最后一句建议实验室全面换用新版。</p>
+<p>先把报告合上。你要亲自问的第一个问题是什么？</p>
+<p>这章会让你做三件事。先明确这次工作想让谁学会什么，再亲手检查一个样本，最后给自己出一道换了情境仍能作答的题。</p>
+<h2 id="s1">1.1　把交付、学习和休息分开考虑</h2>
+<p>同一份程序可以有两种用途。你可能需要在明天交出一张可信的表。你也可能想在下个月能够独立评价一种从未见过的视频模型。</p>
+<p>为第一项目标，已经验证过的程序可以在你休息期间批量执行。为第二项目标，你需要亲自做几次判断，并看到自己的判断在什么地方会失败。</p>
+<p>再看四种今晚就能采取的行动。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>今晚的选择</th>
+<th>明早可能多出什么</th>
+<th>你放弃了什么机会</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自己拿两条视频手算</td>
+<td>你知道答案怎样从视频里得出</td>
+<td>少做了一些批量处理</td>
+</tr>
+<tr>
+<td>让 AI 运行已经核过的程序</td>
+<td>一批有记录可查的结果</td>
+<td>省去的步骤少了一次练习机会</td>
+</tr>
+<tr>
+<td>推迟只适用于旧版的适配工作</td>
+<td>你保留了换工具的选择</td>
+<td>晚一天看到实际问题</td>
+</tr>
+<tr>
+<td>按时休息，明天再判断</td>
+<td>你保留了整段休息时间</td>
+<td>今晚不会产生新的判断</td>
+</tr>
+</tbody>
+</table></div>
+<p>四种选择可以用于同一个项目的不同部分。今天亲手验两条，晚上让程序算剩下的，暂缓适配即将停用的接口，然后去休息。<strong>人可以休息，项目也可以暂停。是否值得让程序继续运行，要看明早的结果会改变哪个决定。</strong></p>
+<h2 id="s2">1.2　先亲手做一次决定实验含义的操作</h2>
+<p>研究问题是，模型能否根据视频判断两个动作的先后顺序？</p>
+<p>我们分别拍下按红色按钮和按蓝色按钮的动作。每段都从空桌面开始，动作结束后手离开，按钮恢复原状。把同样的两个片段按两种顺序拼接。模型一次只看一条视频，回答先按了哪种颜色。文件名和问题都不能提示答案。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>同一对视频</th>
+<th>正确答案</th>
+<th>模型甲的回答</th>
+<th>模型乙的回答</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>先按红色，再按蓝色</td>
+<td>红</td>
+<td>红</td>
+<td>蓝</td>
+</tr>
+<tr>
+<td>先按蓝色，再按红色</td>
+<td>蓝</td>
+<td>红</td>
+<td>红</td>
+</tr>
+</tbody>
+</table></div>
+<p>先自己数一遍。甲答对一条，乙一条也没答对。再问一个不同的问题。调换动作顺序后，哪一个模型改变了回答？</p>
+<p>乙改变了回答，但两次都答反了。甲始终答红。这个例子区分了三种能力。</p>
+<ol>
+<li><strong>单条回答正确</strong>。这一次是否给出了正确颜色？</li>
+<li><strong>对调换顺序有反应</strong>。两条视频的回答是否不同？</li>
+<li><strong>两个方向都判断正确</strong>。两条视频是否分别答对？</li>
+</ol>
+<p>只要你能构造出乙这样的例子，就能发现一份把第二项写成第三项的报告。这个发现不会自动出现在模型生成的总分里。</p>
+<p>现在再追问一步。假如模型只看第一段动作里出现的颜色，它也能在这里拿满分。要检验它能否比较相隔很远的两个事件，可以让第一个动作与问题无关，再问中间两个动作的顺序。这个新问题需要新证据。</p>
+<h2 id="s3">1.3　怎样知道自己在学习</h2>
+<p>有一项研究让 52 位有 Python 经验、此前没用过 Trio 的开发者学习这个异步编程库。研究者随机分组，一组可以使用 AI 辅助，另一组独立完成，之后两组都在没有 AI 的情况下参加测验。</p>
+<p>27 分的测验里，允许使用 AI 的一组平均少得 4.15 分。主实验里，两组完成任务所用时间的差异没有达到统计显著水平。这个结果关注短时学习和紧接着的测验。它无法直接告诉我们一个研究生三年后的研究能力会怎样。<a href="https://arxiv.org/html/2601.20245v1#S5.SS2">Shen 与 Tamkin 的主实验</a></p>
+<p>我们可以借用这种将当场表现与独立测验分开观察的办法。</p>
+<ul>
+<li><strong>今天先预测</strong>。在读 AI 的解释前，写下你会怎样评分，以及哪一种回答会让你的评分办法失效。</li>
+<li><strong>今天再核对</strong>。让 AI 给出另一种评分方法。你亲自找一个能让两种方法得出不同结论的例子。</li>
+<li><strong>隔天换题</strong>。把按钮改成两个声音，把视频改成录音。独立写出一次猜对、顺序改变就改口、两种顺序都答对的区别。</li>
+<li><strong>一周后再决定</strong>。拿一份新的结果表，指出你愿意接受的结论、需要删去的结论，以及改变判断还缺什么证据。</li>
+</ul>
+<p>每次只记三项，独立用时、漏掉的关键问题和需要别人提醒的地方。重复背同一份答案会让用时变短，换一个情境才能检查你能否自己运用这个方法。</p>
+<h2 id="s4">1.4　什么工作可以整个交出去</h2>
+<p>我建议先判断工作失败时会发生什么。给图片统一编号和决定一篇论文能否声称发现了某种能力，需要的检查方式差得很远。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>任务</th>
+<th>你需要亲自掌握的部分</th>
+<th>可以整批交给程序或 AI 的部分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>整理文献</td>
+<td>看懂一篇论文实际给了模型哪些信息</td>
+<td>根据已核实的题名和标识整理引用、去重、生成索引</td>
+</tr>
+<tr>
+<td>制作数据</td>
+<td>亲手检查一组样本，指出哪些线索会泄露答案</td>
+<td>按固定规则生成其他样本、核对清单、统计缺失</td>
+</tr>
+<tr>
+<td>比较模型</td>
+<td>说明为什么一个简单方法也可能得高分</td>
+<td>按已冻结的测试方案运行各版本、保存完整预测</td>
+</tr>
+<tr>
+<td>写报告</td>
+<td>决定每句结论的范围，解释最不利的例子</td>
+<td>把核准的数据填入表格、重画图、检查引用是否缺项</td>
+</tr>
+</tbody>
+</table></div>
+<p>交接前，找一项你打算委托的任务，自己完成下面四个动作。</p>
+<ol>
+<li><strong>说出合格条件</strong>。例如，每一对必须包含两种顺序，两次输出都可追溯。</li>
+<li><strong>算对一个最小例子</strong>。你能在纸上独立得到程序应该返回的数。</li>
+<li><strong>抓住一个缺陷</strong>。删除一条记录后，系统会停在哪里？你能否区分漏记录和模型明确拒答？</li>
+<li><strong>处理一个新情况</strong>。如果每个视频增加一次无关动作，你会保留哪些检查，改变哪些检查？</li>
+</ol>
+<p>这是本课建议的试交接办法。第一次通过，只交一小批。用一个没见过的例子再测，确认程序会报告异常，才扩大范围。任务定义改变后，重新检查受影响的部分。</p>
+<h2 id="s5">本章练习</h2>
+<p>选最近一次交给 AI 的工作，写下你最想保留的一项独立能力。请同学给你两份没有标明来源的结果，一份可靠，另一份只改一处会影响结论的细节。你要找出差异，也要说明哪一份可以放心使用。</p>
+<p>如果独自学习，直接做<a href="challenge.html">盲审题</a>。把第一遍判断留下来，等第二次作答时再比较。</p>
+<p><strong>交付物</strong>是一张三行清单。你现在可以交出的步骤、仍要亲手练的判断、下一次会让你收回任务的具体情形，各写一行。</p>
+
+<nav class="turn"><a href="index.html">← 课程首页</a><a href="wait.html">今天动手，还是等下一代模型 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

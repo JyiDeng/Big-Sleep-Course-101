@@ -1,0 +1,60 @@
+<main class="wrap" id="main">
+<section class="hero" aria-labelledby="course-title">
+<div class="intro">
+<p class="kicker">BIG SLEEP COURSE <i>101</i></p>
+<h1 id="course-title">大眠理论</h1>
+<p class="tag">模型越来越强，今天还该亲自练什么？</p>
+<p class="lead">从一份隔夜的实验报告出发，讨论何时动手、何时等待，怎样交接工作和独立核验结果。</p>
+<div class="actions"><a class="primary" href="practice.html">开始第一章 <span aria-hidden="true">→</span></a>
+<a class="under" href="challenge.html">先做十分钟盲审 ↗</a></div>
+</div>
+<figure class="report">
+<div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<figcaption><span>教学实验　/　20 对视频</span><h2>新版真的进步了吗？</h2><p>每对视频只调换按键顺序。模型要判断先按红键还是蓝键。</p></figcaption>
+<div class="switch" role="group" aria-label="选择评分方法">
+<button type="button" aria-pressed="true" data-mode="single">逐条计分</button><button type="button" aria-pressed="false" data-mode="paired">成对计分</button>
+</div>
+<div id="pair-data" data-values='@@SCORES@@'>
+<div class="series" id="old"><span>旧版</span><span class="grid" aria-hidden="true"></span><strong>85%</strong></div>
+<div class="series" id="new"><span>新版</span><span class="grid" aria-hidden="true"></span><strong>90%</strong></div>
+</div>
+<p class="result" aria-live="polite" id="paired-result">40 条里，新版多答对 2 条。</p>
+<p class="hint" id="pair-note">每列代表一对视频。亮点表示这条答对了。</p>
+<a class="report-source" href="defend.html">查看随课数据的计算过程 <span aria-hidden="true">↗</span></a>
+</figure>
+</section>
+<section id="chapters" class="band chapters">
+<div class="shelf-title"><p class="kicker">01　/　READ</p><h2>五章讲义</h2><p>同一组红蓝按钮视频，五次不同的研究决定。</p><a class="under" href="teaching.html">查看教学安排 ↗</a></div>
+<div class="listing">@@LESSONS@@</div>
+</section>
+<section id="lab" class="lab">
+<p class="kicker">02　/　EXPERIMENT</p>
+<div class="lab-title"><h2>等新模型能省几天？</h2><a class="under" href="wait.html">回到第二章 ↗</a></div>
+<p class="lab-context">现在开始需要 10 天。若新版可用，只需 3 天。两种方案都含 2 天共用准备工作。试着改动条件，比较平均用时和按时完成的概率。</p>
+<div class="experiment">
+<form id="controls" aria-label="修改等待条件">
+<label for="chance">新版可用的概率 <output id="prob" for="chance">60%</output></label>
+<input type="range" min="0" max="100" step="1" value="60" id="chance">
+<label for="wait">几天后能确认 <output id="day" for="wait">4 天</output></label>
+<input type="range" min="0" max="12" step="1" value="4" id="wait">
+<label for="due">第几天截止 <output id="deadline" for="due">10 天</output></label>
+<input type="range" min="3" max="22" step="1" value="10" id="due">
+<button type="reset" class="reset">恢复初始条件</button>
+</form>
+<div class="schedule" aria-live="polite">
+<div class="axis"><span>开始方式</span><span>平均完成时间</span><span>按时概率</span></div>
+<div class="compare" id="now"><b>立即开始</b><span><strong>10 天</strong><span class="track"><i></i></span></span><b>100%</b></div>
+<div class="compare" id="later"><b>只等新版</b><span><strong>9.8 天</strong><span class="track"><i></i></span></span><b>60%</b></div>
+<div class="compare" id="prepare"><b>先做准备</b><span><strong>7.8 天</strong><span class="track"><i></i></span></span><b>60%</b></div>
+<p id="advice">先做准备平均早 2.2 天完成，仍有 40% 的机会错过期限。</p>
+<details><summary>怎样算出这三个结果？</summary><p id="formula">新版可用时第 7 天完成，不可用时第 14 天完成。提前准备可以把两种完成时间都缩短 2 天。</p><p>平均用时按两种结果的概率加权。截止日当天完成也算按时。假设开工后不再更换工具，试用时间已计入等待时间。这里的概率由你设定。</p></details>
+</div>
+</div>
+</section>
+<section id="resources" class="band resources">
+<div class="shelf-title"><p class="kicker">03　/　PRACTICE</p><h2>练习与工作表</h2><p>用教学数据手算或复查，也可以换成自己的题目。</p><a class="under" href="pairs.csv" download>下载 40 条教学记录 ↓</a></div>
+<div class="resource-grid">@@MATERIALS@@<a class="resource" href="contribute.html"><b>一起改进课程 <span aria-hidden="true">↗</span></b><span>提出反例、校对材料或完善程序。</span></a></div>
+</section>
+<aside class="thanks"><img src="moon.svg" alt="" width="38" height="38"><div><h2>致原图创作者</h2><p>课程的名字和灵感来自一张经微信转发的《大眠理论》目录图。感谢创作者让我们认真讨论模型进步以后，人的时间该怎样用。作者与首发地址仍待核实，欢迎提供公开线索。</p><a class="under" href="credits.html">创作说明与参考资料 ↗</a></div></aside>
+<noscript>本页的试算需要 JavaScript。所有讲义、数据与手算步骤都可以直接阅读。</noscript>
+</main>

@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs"
 SOURCE = "https://github.com/JyiDeng/Big-Sleep-Course-101"
 MD = MarkdownIt("commonmark", {"html": True}).enable("table")
-CHAPTERS = [
+PRACTICE = [
     ("chapters/01-practice.md", "practice.html", "哪些能力值得亲自练", "用一个反例，检查自己是否能判断 AI 的回答。"),
     ("chapters/02-wait.md", "wait.html", "今天动手，还是等下一代模型", "同时计算完成时间和错过期限的可能性。"),
     ("chapters/03-delegate.md", "delegate.html", "睡前怎样交代一项研究", "先交出两组数据，看程序遇到缺项会怎么做。"),
@@ -30,10 +30,25 @@ MORE = [
     ("CREDITS.md", "credits.html", "创作说明与参考资料", "原图致谢、参考阅读与许可说明。"),
     ("CONTRIBUTING.md", "contribute.html", "参与改进", "运行测试和重新构建静态页面。"),
 ]
-PAGES = CHAPTERS + MORE
+CHAPTERS = []
+for src in sorted((ROOT / 'reading').glob('*.md')):
+    title, _, intro = src.read_text(encoding='utf-8').splitlines()[:3]
+    CHAPTERS.append((src.relative_to(ROOT).as_posix(), src.stem[3:] + ".html",
+                     title.split("　",1)[1], intro))
+REFERENCE = [("DATA.md", "data.html", "图表与数据来源", "论文图表索引与下载")]
+PAGES = CHAPTERS + REFERENCE + PRACTICE + MORE
 LINKS = {s: d for s, d, _, _ in PAGES}
 LINKS.update({"README.md": "index.html", "docs/index.html": "index.html",
               "data/pairs.csv": "pairs.csv", "LICENSE": "cc-by.txt", "LICENSE-CODE": "mit.txt"})
+
+
+for filename in ("timing", "prices", "horizon"):
+    LINKS[f"data/{filename}.csv"] = f"{filename}.csv"
+
+
+def records(key):
+    with (ROOT / "data" / (key + ".csv")).open(encoding="utf-8", newline="") as f:
+        return html.escape(json.dumps(list(csv.DictReader(f)), separators=(",", ":"), ensure_ascii=False), quote=True)
 
 
 def rebase(source, target):
@@ -79,14 +94,14 @@ def frame(title, text, desc, home=False):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(page_title)}</title>
 <meta name="description" content="{html.escape(desc, quote=True)}">
-<meta name="theme-color" content="#faf9f5">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
 <script src="course.js" defer></script>
 </head><body class="{'home' if home else 'reader'}">
 <a class="skip" href="#main">跳到正文</a>
 <header class="mast"><div class="wrap mast-in">
 <a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
-<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="{SOURCE}">GitHub <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="主要导航"><a href="index.html#chapters">全书目录</a><a href="data.html">数据来源</a><a href="index.html#resources">练习与附录</a><a class="git" href="{SOURCE}">GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
 {text}
 <footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
@@ -108,48 +123,73 @@ def reading_page(i):
     source, path, label, desc = PAGES[i]
     original, toc, body = render(source)
     if i < len(CHAPTERS):
-        marker = f"第{'一二三四五'[i]}章"
+        marker = f"第{'一二三四五六七八九十'[i]}章"
         assert original == marker + "　" + label
         title = label
     else:
         marker, title = original.split("　", 1) if "　" in original else ("练习与资料", original)
-    side = f'<nav class="side" aria-label="阅读目录"><h2>五章讲义</h2>{link_list(CHAPTERS,path)}<h2>练习与资料</h2>{link_list(MORE,path)}</nav>'
+    side = f'<nav class="side" aria-label="阅读目录"><h2>全书目录</h2>{link_list(CHAPTERS,path)}{link_list(REFERENCE,path)}<h2>教学案例</h2>{link_list(PRACTICE,path)}<h2>练习与资料</h2>{link_list(MORE,path)}</nav>'
+    if path == "sources.html":
+        for before, key, name in [("s2","prices","选一项测试，查看首末报价"),("s4","horizon","选择模型，比较两种成功率")]:
+            part = f'<figure class="explore" data-kind="{key}" data-rows="{records(key)}"><label>{name}<select></select></label><div aria-live="polite"></div><figcaption>据 Liu 与 Zheng 的附录表 {"8" if key=="prices" else "9"} 重绘　<a href="data.html">查看数据说明 ↗</a></figcaption></figure>'
+            anchor = f'<h2 id="{before}">'
+            assert anchor in body
+            body = body.replace(anchor, part + anchor)
+    if path == "work.html":
+        body += (ROOT / "tools/web/effort.html").read_text(encoding="utf-8")
+    if path == "timing.html":
+        body = body.replace('<h2 id="s4">', chart() + '<h2 id="s4">')
     jumps = "".join(f'<a href="#{ident}">{html.escape(name)}</a>' for ident, name in toc)
     prev = ('index.html', '课程首页') if i == 0 else (PAGES[i-1][1], PAGES[i-1][2])
     nxt = (PAGES[i+1][1], PAGES[i+1][2]) if i + 1 < len(PAGES) else ('index.html', '课程首页')
     links = f'<nav class="turn"><a href="{prev[0]}">← {prev[1]}</a><a href="{nxt[0]}">{nxt[1]} →</a></nav>'
+    if (source, path, label, desc) in PRACTICE:
+        marker = "附录 · 教学案例 " + str(PRACTICE.index((source, path, label, desc))+1)
     body = f"""<main id="main" class="wrap shell">{side}
 <article class="lesson">
 <div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>{marker}
 <a class="source" href="{SOURCE}/blob/main/{source}">Markdown 原文 ↗</a></div>
 <h1>{html.escape(title)}</h1>
-<details class="jump"><summary>本页目录</summary>{jumps}</details>
+<details class="jump" open><summary>本页目录</summary>{jumps}</details>
 {body}
 {links}</article></main>"""
     return frame(label, body, desc)
 
 
+def chart():
+    source = (ROOT / "tools/web/chart.html").read_text(encoding="utf-8")
+    return source.replace("@@TIMING@@", records("timing"))
+
+
 def home_page():
-    lessons = "".join(
-        f'<a class="row" href="{path}"><span class="num">{i:02d}</span>'
-        f'<span><b>{title}</b><span class="dek">{desc}</span></span><span class="arrow" aria-hidden="true">↗</span></a>'
-        for i, (_, path, title, desc) in enumerate(CHAPTERS, 1))
+    parts = ["理解大眠", "在学校和职场", "几个月到几年", "让 AI 独立工作", "重新开工与汇报"]
+    lessons = ""
+    for i, (src, path, title, _) in enumerate(CHAPTERS):
+        if i % 2 == 0:
+            lessons += f'<div class="part"><span>0{i//2+1}</span>{parts[i//2]}</div>'
+        lessons += f'<section class="topic"><h3><a href="{path}"><small>第{"一二三四五六七八九十"[i]}章</small>{title} <i>↗</i></a></h3>'
+        for anchor, heading in render(src)[1]:
+            n, text = heading.split("　", 1)
+            lessons += f'<a href="{path}#{anchor}"><span>{n}</span>{text}</a>'
+        lessons += "</section>"
     materials = "".join(
         f'<a class="resource" href="{path}"><b>{title} <span aria-hidden="true">↗</span></b><span>{desc}</span></a>'
         for _, path, title, desc in MORE[:5])
+    cases = "".join(f'<a href="{path}">{i}　{title} ↗</a>' for i,(_,path,title,_) in enumerate(PRACTICE,1))
     with (ROOT / "data/pairs.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
     totals = {method: [sum(row[method] == row["first"] for row in rows if int(row["pair"]) == n)
                        for n in range(1, 21)] for method in ("old", "new")}
     body = (ROOT / "tools/web/home.html").read_text(encoding="utf-8")
+    body = body.replace("@@CHART@@", chart()).replace("@@CASES@@", cases)
     body = body.replace("@@LESSONS@@", lessons).replace("@@MATERIALS@@", materials)
     body = body.replace("@@SCORES@@", json.dumps(totals, separators=(",", ":")))
-    return frame("大眠理论", body, "一门讨论学习、等待和科研分工的中文开放课程。用五章讲义、可复算数据和互动实验，判断哪些步骤可以放心交给 AI。", True)
+    return frame("大眠理论", body, "写给学生和职场新人的 AI 科普读物。十章四十节，用课堂实验、工作记录和历史模拟讨论今天学什么、何时等待和怎样交接。", True)
 
 
 def main():
     OUT.mkdir(exist_ok=True)
-    for source in ("LICENSE", "LICENSE-CODE", "data/pairs.csv"):
+    for source in ("LICENSE", "LICENSE-CODE", "data/pairs.csv", "data/timing.csv", "data/prices.csv", "data/horizon.csv"):
         shutil.copyfile(ROOT / source, OUT / LINKS[source])
     for i, (_, path, _, _) in enumerate(PAGES):
         (OUT / path).write_text(reading_page(i), encoding="utf-8")

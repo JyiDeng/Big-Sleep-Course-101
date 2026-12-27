@@ -1,42 +1,96 @@
 # 大眠理论
 
-**模型越来越强，我今天还该亲自练什么？**
+**如果明年的 AI 能做得更好，今天还值得花时间学吗？**
 
-睡前，你把两版视频模型的测试交给 AI。早上，它告诉你，答对的比例从 85% 提高到了 90%。今天就要决定是否换模型。你会先看哪几条原始记录？
+[在线阅读](https://jyideng.github.io/Big-Sleep-Course-101/)　·　[比较开工时机](https://jyideng.github.io/Big-Sleep-Course-101/#chart)　·　[图表来源和数据下载](DATA.md)
 
-这是一门写给学生、研究者和经常用 AI 工作的人的中文开源课。五章围绕同一个实验展开。你要决定什么时候亲自练，什么时候等新模型，怎样把工作交出去，以及拿到结果后能说到哪一步。
+这是一份写给学生和职场新人的中文科普读物。我们从一张流传的教材目录图出发，追问一个横跨几个月甚至几年的选择。现在投入的时间，等到工具换代之后还有多少用处？
 
-[**在线阅读与互动实验**](https://jyideng.github.io/Big-Sleep-Course-101/)　·　[**从第一章开始**](chapters/01-practice.md)　·　[**先试一道盲审题**](practice/challenge.md)
+## 先看三项研究
 
-## 先做一个决定
+- **还在读书**。近千名高中生参加的数学实验里，使用普通 GPT 界面的一组练习成绩高了约 48%，撤去工具后考试成绩却低约 17%。[为什么练习和考试给出相反的结果？](reading/03-school.md)
+- **刚开始工作**。一项追踪 5,172 名客服人员的研究发现，使用 AI 后平均每小时解决的问题多了约 15%。另一次实验里，熟悉自己项目的开发者使用 AI 反而多花了 19% 的时间。[怎样判断工具对你的工作有没有帮助？](reading/04-work.md)
+- **正在选方向**。研究者把 34 条历史价格记录用来模拟项目开工。对于开工后无法更换工具、预计需要一年的项目，按剩余工期决定平均能节约 30% 的时间。这个结果依赖价格与工期同步变化的假设。[哪些项目适合等待？](reading/05-timing.md)
 
-视频里有人按了两次按钮，一次红色，一次蓝色。研究者把相同的动作片段换个顺序，做成了 20 对视频。模型每次只看一条，回答哪种颜色先出现。
+[用自己的记录比较两种方法花了多少时间](https://jyideng.github.io/Big-Sleep-Course-101/work.html#effort)
 
-|比较方法|旧模型|新模型|
-|---|---|---|
-|每条视频单独计分|34 / 40|36 / 40|
-|每一对都要两条答对|17 / 20|16 / 20|
+## 十章四十节
 
-假如你要采购一套按条计费的视频标注服务，和你要研究模型是否能区分动作顺序，**你会作出同一个决定吗？**
+### [第一章　大眠理论究竟在等什么](reading/01-idea.md)
 
-这是人为构造的教学例子。你可以[逐条看预测](data/pairs.csv)，也可以在[第五章](chapters/05-defend.md)手算两个比例。全课无需购买模型服务，也可以离线阅读。
+- [1.1　等工具、交给工具、自己休息](https://jyideng.github.io/Big-Sleep-Course-101/idea.html#s1)
+- [1.2　为什么模型进步会改变开工时间](https://jyideng.github.io/Big-Sleep-Course-101/idea.html#s2)
+- [1.3　用模型换代衡量时间，有什么用](https://jyideng.github.io/Big-Sleep-Course-101/idea.html#s3)
+- [1.4　立项前后，等一天的代价有什么不同](https://jyideng.github.io/Big-Sleep-Course-101/idea.html#s4)
 
-## 五章课程
+### [第二章　那些漂亮的曲线从哪里来](reading/02-sources.md)
 
-|章节|这一章要解决的问题|读完后你会留下什么|
-|---|---|---|
-|[第一章　哪些能力值得亲自练](chapters/01-practice.md)|当 AI 能交出成品，你怎样知道自己学会了？|一份能独立完成的检查题|
-|[第二章　今天动手，还是等下一代模型](chapters/02-wait.md)|等四天能省七天工作，什么情况下值得等？|一份写明期限和退路的决策记录|
-|[第三章　睡前怎样交代一项研究](chapters/03-delegate.md)|你离开后，AI 凭什么判断自己做完了？|一张经过小样本试跑的交接单|
-|[第四章　什么情况值得叫醒你](chapters/04-return.md)|更新、缺数据、费用增加，哪一种会改变计划？|一套能暂停也能恢复的处理办法|
-|[第五章　醒来后如何为结果答辩](chapters/05-defend.md)|两个分数给出相反排序时，你会怎样写结论？|一段可以追溯到原始记录的答辩|
+- [2.1　追踪同一种能力的最低价格](https://jyideng.github.io/Big-Sleep-Course-101/sources.html#s1)
+- [2.2　从真实价格到假想工期](https://jyideng.github.io/Big-Sleep-Course-101/sources.html#s2)
+- [2.3　模型能独立做多久的工作](https://jyideng.github.io/Big-Sleep-Course-101/sources.html#s3)
+- [2.4　跨领域的图表能说明多少](https://jyideng.github.io/Big-Sleep-Course-101/sources.html#s4)
 
-## 怎样用这门课
+### [第三章　学生该把哪些练习留给自己](reading/03-school.md)
 
-- **有十分钟**，先做[盲审题](practice/challenge.md)。把答案写下来，再打开解析。
-- **今晚就要交接工作**，复制[任务交接单](worksheets/handoff.md)和[早晨复核单](worksheets/review.md)。先用两对数据走一次。网页版可以[填写交接单](https://jyideng.github.io/Big-Sleep-Course-101/handoff.html)和[填写复核单](https://jyideng.github.io/Big-Sleep-Course-101/review.html)，离开页面前可下载自己的记录。
-- **想亲自验证数字**，按[复算指南](practice/README.md)运行 Python 程序，试一次漏样本、一次重复记录和一次改变答案。
-- **准备开课**，用[教学安排](TEACHING.md)组织五次讨论或一学期的实践课。每次都保留一种能让自己改变决定的结果。
+- [3.1　为什么作业进步了，考试反而退步](https://jyideng.github.io/Big-Sleep-Course-101/school.html#s1)
+- [3.2　什么时候让 AI 提示，什么时候让它直接做](https://jyideng.github.io/Big-Sleep-Course-101/school.html#s2)
+- [3.3　为什么读懂一段代码还不够](https://jyideng.github.io/Big-Sleep-Course-101/school.html#s3)
+- [3.4　一个学期里怎样看见自己在进步](https://jyideng.github.io/Big-Sleep-Course-101/school.html#s4)
+
+### [第四章　入职第一年，谁从 AI 中获益](reading/04-work.md)
+
+- [4.1　客服新人怎样借用同事的经验](https://jyideng.github.io/Big-Sleep-Course-101/work.html#s1)
+- [4.2　写一份报告究竟省多少时间](https://jyideng.github.io/Big-Sleep-Course-101/work.html#s2)
+- [4.3　为什么有经验的开发者反而慢了](https://jyideng.github.io/Big-Sleep-Course-101/work.html#s3)
+- [4.4　怎样给自己的工作计时](https://jyideng.github.io/Big-Sleep-Course-101/work.html#s4)
+
+### [第五章　等到什么时候才值得开工](reading/05-timing.md)
+
+- [5.1　画出自己的学习曲线和工具的进步曲线](https://jyideng.github.io/Big-Sleep-Course-101/timing.html#s1)
+- [5.2　等一个月，工作量能少多少](https://jyideng.github.io/Big-Sleep-Course-101/timing.html#s2)
+- [5.3　把不同规则放回历史，哪一种表现好](https://jyideng.github.io/Big-Sleep-Course-101/timing.html#s3)
+- [5.4　自己能中途换工具，结论怎样改变](https://jyideng.github.io/Big-Sleep-Course-101/timing.html#s4)
+
+### [第六章　选方向时，哪些投入可以带走](reading/06-career.md)
+
+- [6.1　专用系统领先多久](https://jyideng.github.io/Big-Sleep-Course-101/career.html#s1)
+- [6.2　把作品集做成换工具也能读懂的材料](https://jyideng.github.io/Big-Sleep-Course-101/career.html#s2)
+- [6.3　有竞争者的时候，为什么大家会提早动手](https://jyideng.github.io/Big-Sleep-Course-101/career.html#s3)
+- [6.4　个人省下的时间，社会能得到多少](https://jyideng.github.io/Big-Sleep-Course-101/career.html#s4)
+
+### [第七章　开工前先把问题拆明白](reading/07-prepare.md)
+
+- [7.1　把任务拆到别人能够独立检查](https://jyideng.github.io/Big-Sleep-Course-101/prepare.html#s1)
+- [7.2　先做最有可能改变方案的一步](https://jyideng.github.io/Big-Sleep-Course-101/prepare.html#s2)
+- [7.3　怎么知道一项工作可以完全交出去](https://jyideng.github.io/Big-Sleep-Course-101/prepare.html#s3)
+- [7.4　离开前，把什么写进交接单](https://jyideng.github.io/Big-Sleep-Course-101/prepare.html#s4)
+
+### [第八章　人离开后，AI 能做完什么](reading/08-agents.md)
+
+- [8.1　哪些工作适合同时做](https://jyideng.github.io/Big-Sleep-Course-101/agents.html#s1)
+- [8.2　多一个智能体，代价增加多少](https://jyideng.github.io/Big-Sleep-Course-101/agents.html#s2)
+- [8.3　人什么时候可以离开](https://jyideng.github.io/Big-Sleep-Course-101/agents.html#s3)
+- [8.4　八小时后，为什么还在等待授权](https://jyideng.github.io/Big-Sleep-Course-101/agents.html#s4)
+
+### [第九章　什么变化值得重新开工](reading/09-updates.md)
+
+- [9.1　大版本发布，先试自己上次失败的任务](https://jyideng.github.io/Big-Sleep-Course-101/updates.html#s1)
+- [9.2　小更新引起的误报](https://jyideng.github.io/Big-Sleep-Course-101/updates.html#s2)
+- [9.3　只开放预约，什么时候结束等待](https://jyideng.github.io/Big-Sleep-Course-101/updates.html#s3)
+- [9.4　导师或主管来找你，怎样恢复进度](https://jyideng.github.io/Big-Sleep-Course-101/updates.html#s4)
+
+### [第十章　怎样为等待和成果答辩](reading/10-results.md)
+
+- [10.1　等了三个月，哪些经历算得上观察](https://jyideng.github.io/Big-Sleep-Course-101/results.html#s1)
+- [10.2　改了方向，如何解释原来的判断](https://jyideng.github.io/Big-Sleep-Course-101/results.html#s2)
+- [10.3　两分钟口头报告，讲清一个百分数](https://jyideng.github.io/Big-Sleep-Course-101/results.html#s3)
+- [10.4　关掉 AI 以后，能回答哪些追问](https://jyideng.github.io/Big-Sleep-Course-101/results.html#s4)
+
+## 图表与练习
+
+[价格变化](data/prices.csv)、[任务时长](data/horizon.csv)和[开工模拟](data/timing.csv)整理自 Liu 与 Zheng 的 [The Big Sleep Theory](https://arxiv.org/html/2612.38354v1) 附表。我们把表格转成 CSV 并重新绘图，原文采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[数据说明](DATA.md)区分历史观察、实际参与者的实验和模型推算。
+
+原版的五章教学案例保留在[练习与附录](https://jyideng.github.io/Big-Sleep-Course-101/#resources)。可以做[十分钟盲审](practice/challenge.md)，[复算教学数据](practice/README.md)，填写[交接单](worksheets/handoff.md)与[复核单](worksheets/review.md)，也可以查看[教学安排](TEACHING.md)。下载项目后打开 docs/index.html 即可离线阅读。
 
 ## 灵感与致谢
 

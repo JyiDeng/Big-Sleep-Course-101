@@ -31,7 +31,7 @@ python3 -m unittest discover -s practice -p 'test_*.py' -v
 成对通过状态变化的组　17
 ```
 
-试着解释为什么最后两行的组号不一样。完成以后再读[第五章](../chapters/05-defend.md)。
+试着解释为什么最后两行的组号不一样。完成以后再读[教学案例五](../chapters/05-defend.md)。
 
 ## 给程序制造四种情况
 

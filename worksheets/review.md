@@ -44,4 +44,4 @@
 
 如果其中一句只能照读 AI 的原文，请回到对应的原始材料，再亲自判断一次。
 
-[返回交接单](handoff.md)　·　[回到第五章](../chapters/05-defend.md)
+[返回交接单](handoff.md)　·　[回到教学案例五](../chapters/05-defend.md)

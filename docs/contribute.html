@@ -4,21 +4,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>参与改进 · 大眠理论</title>
 <meta name="description" content="运行测试和重新构建静态页面。">
-<meta name="theme-color" content="#faf9f5">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
 <script src="course.js" defer></script>
 </head><body class="reader">
 <a class="skip" href="#main">跳到正文</a>
 <header class="mast"><div class="wrap mast-in">
 <a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
-<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="主要导航"><a href="index.html#chapters">全书目录</a><a href="data.html">数据来源</a><a href="index.html#resources">练习与附录</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
-<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>五章讲义</h2><a href="practice.html"><small>01</small>哪些能力值得亲自练</a><a href="wait.html"><small>02</small>今天动手，还是等下一代模型</a><a href="delegate.html"><small>03</small>睡前怎样交代一项研究</a><a href="return.html"><small>04</small>什么情况值得叫醒你</a><a href="defend.html"><small>05</small>醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html" aria-current="page">参与改进</a></nav>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>全书目录</h2><a href="idea.html"><small>01</small>大眠理论究竟在等什么</a><a href="sources.html"><small>02</small>那些漂亮的曲线从哪里来</a><a href="school.html"><small>03</small>学生该把哪些练习留给自己</a><a href="work.html"><small>04</small>入职第一年，谁从 AI 中获益</a><a href="timing.html"><small>05</small>等到什么时候才值得开工</a><a href="career.html"><small>06</small>选方向时，哪些投入可以带走</a><a href="prepare.html"><small>07</small>开工前先把问题拆明白</a><a href="agents.html"><small>08</small>人离开后，AI 能做完什么</a><a href="updates.html"><small>09</small>什么变化值得重新开工</a><a href="results.html"><small>10</small>怎样为等待和成果答辩</a><a href="data.html">图表与数据来源</a><h2>教学案例</h2><a href="practice.html">哪些能力值得亲自练</a><a href="wait.html">今天动手，还是等下一代模型</a><a href="delegate.html">睡前怎样交代一项研究</a><a href="return.html">什么情况值得叫醒你</a><a href="defend.html">醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html" aria-current="page">参与改进</a></nav>
 <article class="lesson">
 <div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>练习与资料
 <a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/CONTRIBUTING.md">Markdown 原文 ↗</a></div>
 <h1>参与改进</h1>
-<details class="jump"><summary>本页目录</summary><a href="#s1">内容修订</a><a href="#s2">运行和构建</a><a href="#s3">许可</a></details>
+<details class="jump" open><summary>本页目录</summary><a href="#s1">内容修订</a><a href="#s2">运行和构建</a><a href="#s3">许可</a></details>
 <p>欢迎提供新的反例、复算记录、讲义修订和原图出处。请把未公开数据和个人记录留在本地。</p>
 <h2 id="s1">内容修订</h2>
 <p>先写出你想改的判断，指出哪一个具体输入或比较能够检验它。新增案例请区分人工构造的教学数据、真实实验和仍未验证的想法。引用研究时请附原论文或课程链接，并写清样本和限制。</p>
@@ -32,7 +32,7 @@ python3 -m venv .venv
 .venv/bin/python tools/build.py
 .venv/bin/python tools/check.py
 </code></pre>
-<p>讲义原文位于 chapters、worksheets、practice 目录以及项目首页的 Markdown 文件。请优先修改原文，再重新构建 docs 中的 HTML。网页模板由 tools/build.py 生成，样式与互动程序分别在 docs 的 CSS 和 JavaScript 文件中。下载后可直接用浏览器打开 docs/index.html。</p>
+<p>主课在 reading 目录。原版教学案例、工作表和复算练习分别放在 chapters、worksheets、practice 目录中。修改数据请同步核对 DATA.md 中的来源和单位。请优先修改原文，再重新构建 docs 中的 HTML。网页模板由 tools/build.py 生成，样式与互动程序分别在 docs 的 CSS 和 JavaScript 文件中。下载后可直接用浏览器打开 docs/index.html。</p>
 <p>提交前请核对生成的页面与原文，保留原始数据、对照条件和未通过的案例。请勿提交本地私人目录、访问凭据和未获许可的素材。</p>
 <h2 id="s3">许可</h2>
 <p>提交你有权分享的内容。讲义、工作表和教学数据采用 <a href="cc-by.txt">CC BY 4.0</a>。程序与网页实现采用 <a href="mit.txt">MIT</a>。如果引用有独立许可的材料，请写明适用范围。</p>

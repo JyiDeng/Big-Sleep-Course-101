@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图表与数据来源 · 大眠理论</title>
+<meta name="description" content="论文图表索引与下载">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">全书目录</a><a href="data.html">数据来源</a><a href="index.html#resources">练习与附录</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>全书目录</h2><a href="idea.html"><small>01</small>大眠理论究竟在等什么</a><a href="sources.html"><small>02</small>那些漂亮的曲线从哪里来</a><a href="school.html"><small>03</small>学生该把哪些练习留给自己</a><a href="work.html"><small>04</small>入职第一年，谁从 AI 中获益</a><a href="timing.html"><small>05</small>等到什么时候才值得开工</a><a href="career.html"><small>06</small>选方向时，哪些投入可以带走</a><a href="prepare.html"><small>07</small>开工前先把问题拆明白</a><a href="agents.html"><small>08</small>人离开后，AI 能做完什么</a><a href="updates.html"><small>09</small>什么变化值得重新开工</a><a href="results.html"><small>10</small>怎样为等待和成果答辩</a><a href="data.html" aria-current="page">图表与数据来源</a><h2>教学案例</h2><a href="practice.html">哪些能力值得亲自练</a><a href="wait.html">今天动手，还是等下一代模型</a><a href="delegate.html">睡前怎样交代一项研究</a><a href="return.html">什么情况值得叫醒你</a><a href="defend.html">醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>练习与资料
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/DATA.md">Markdown 原文 ↗</a></div>
+<h1>数据从哪里来，能推断到哪一步</h1>
+<details class="jump" open><summary>本页目录</summary><a href="#s1">三份可以下载的表</a><a href="#s2">逐图回到论文</a><a href="#s3">怎样继续向上游查证</a><a href="#s4">哪些研究直接观察了人</a></details>
+<p>首页的开工比较和第二章的两张交互图采用 Zhiyang Liu 与 Rui Zheng 的预印本 <a href="https://arxiv.org/html/2612.38354v1">The Big Sleep Theory</a> 第一版，2026 年 12 月 23 日。原文按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 发布。JyiDeng 与贡献者整理了表 7、8、9，改写列名和部分单位说明，重绘图表并增加交互。原作者没有参与本项目。</p>
+<h2 id="s1">三份可以下载的表</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>下载</th>
+<th>一行表示什么</th>
+<th>可以复查什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="prices.csv">价格记录</a></td>
+<td>一项测试的一道成绩要求，共 34 行</td>
+<td>论文<a href="https://arxiv.org/html/2612.38354v1#A4.T8">表 8</a>中的首末价格、记录数、持续和观察月数</td>
+</tr>
+<tr>
+<td><a href="horizon.csv">任务时长</a></td>
+<td>一个模型，共 26 行</td>
+<td>论文<a href="https://arxiv.org/html/2612.38354v1#A4.T9">表 9</a>中的发布日期、两种成功率对应的人类专家分钟数及当时有无打破 50% 纪录</td>
+</tr>
+<tr>
+<td><a href="timing.csv">开工比较</a></td>
+<td>一种项目规模，共 11 行</td>
+<td>论文<a href="https://arxiv.org/html/2612.38354v1#A4.T7">表 7</a>中的两种目标、五种规则，在 34 条价格记录上的平均节省百分比</td>
+</tr>
+</tbody>
+</table></div>
+<p>价格表中，Epoch AI 的门槛用参照模型的成绩表示，价格单位为每百万个文本单位的美元数。另两家按跑完一整套测试的美元数记录。持续月数只数到最后一次刷新低价，观察月数一直数到数据源结束。保留原表价格显示精度，以单位说明替代末列的约数倍数。153 个记录包括 34 个起点，所以降价次数合计为 119。多条记录可以共享同一款模型。</p>
+<p>开工比较表中，工期之后每五列依次是事后选最佳时点、根据实际发布调整开工时点、按持续进步估计、提前定日子、总等下一次降价。前五列只算完成日期，后五列把劳动时间也按相同权重计入总成本。两组都假定开工后不能享受新工具带来的进步。正数表示节省，负数表示额外付出。图中的月数由原表取整百分比换算，只能作为近似值。</p>
+<h2 id="s2">逐图回到论文</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>论文位置</th>
+<th>数据和计算办法</th>
+<th>读图时的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/html/2612.38354v1#S0.F1">图 1</a> 与 <a href="https://arxiv.org/html/2612.38354v1#S4.F4">图 4</a></td>
+<td>前者从模拟的未来中选出一例，后者假定工具连续进步</td>
+<td>两图里的人都来自模型设定</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2612.38354v1#S2.F2">图 2</a> 与 <a href="https://arxiv.org/html/2612.38354v1#A4.T11">表 11</a></td>
+<td>数学证明、机器人、编程等项目的已发表成绩</td>
+<td>作者选择了有代表性的故事，不能估计行业替代比例</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2612.38354v1#S3.F3">图 3</a></td>
+<td>价格、METR 任务时长和实际软件问题解决率</td>
+<td>费用、专家分钟数和成功率各有不同单位</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2612.38354v1#S4.F5">图 5</a></td>
+<td>左图用真实报价，右图按报价换算工期</td>
+<td>只有部分工作会随工具变便宜而同步加速</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2612.38354v1#S4.F6">图 6</a></td>
+<td>把不同开工规则放回历史价格序列比较</td>
+<td>只用其他来源估计进步速度，末次报价后假设价格不变，这会使立即开始更有利</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2612.38354v1#S5.F7">图 7</a></td>
+<td>软件榜单的提交记录和通用模型追平成绩的日期</td>
+<td>项目实现、客户关系与个人技能可能在排名变化后仍有价值</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2612.38354v1#S6.F8">图 8</a></td>
+<td>两个团队争夺优先权的理论计算</td>
+<td>竞赛奖励和额外投入来自设定，无法据此计算全社会损益</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s3">怎样继续向上游查证</h2>
+<p>作者在<a href="https://arxiv.org/html/2612.38354v1#A4">附录 D</a>说明了原始材料的获取时间和处理方法。可从 <a href="https://epoch.ai/data-insights/ai-inference-price-trends">Epoch AI</a>、<a href="https://github.com/Aider-AI/aider">Aider</a>、<a href="https://www.swebench.com/">SWE-bench</a>、<a href="https://github.com/SWE-agent/mini-swe-agent">mini-SWE-agent</a> 和 <a href="https://metr.org/assets/benchmark_results_1_1.yaml">METR 时间跨度数据</a> 继续查找。更新后的在线榜单与论文当时的快照可能不同。</p>
+<p>本项目核对的是原文附表。表 8 只有价格序列的摘要，无法单独恢复每次降价的日期和幅度。首页直接读取论文已经算好的平均结果，没有重新执行作者的历史模拟。正文约 2.5 个月的价格减半时间和约七个月的开工分界点，分别采用连续趋势和不定期降价两种估计，不能直接用前一个数字推算后一个。</p>
+<h2 id="s4">哪些研究直接观察了人</h2>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">高中数学</a>和<a href="https://arxiv.org/abs/2601.20245">开发者学习</a>比较有无 AI 帮助及之后的独立表现。<a href="https://pubmed.ncbi.nlm.nih.gov/37440646/">职业写作</a>和<a href="https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf">开源开发</a>观察完成具体任务的用时。<a href="https://academic.oup.com/qje/article/140/2/889/7990658">客服研究</a>跟踪企业逐步引入助手的过程。<a href="https://www.nber.org/papers/w33777">丹麦就业研究</a>把调查与行政记录联系起来。不同研究的参与者、对照方法和产出单位各不相同。</p>
+<p><a href="pairs.csv">附录中的红蓝按钮</a>和十天项目均由本项目为教学构造，没有用于以上图表。</p>
+
+<nav class="turn"><a href="results.html">← 怎样为等待和成果答辩</a><a href="practice.html">哪些能力值得亲自练 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

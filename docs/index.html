@@ -3,26 +3,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>大眠理论 · Big Sleep Course 101</title>
-<meta name="description" content="一门讨论学习、等待和科研分工的中文开放课程。用五章讲义、可复算数据和互动实验，判断哪些步骤可以放心交给 AI。">
-<meta name="theme-color" content="#faf9f5">
+<meta name="description" content="写给学生和职场新人的 AI 科普读物。十章四十节，用课堂实验、工作记录和历史模拟讨论今天学什么、何时等待和怎样交接。">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
 <script src="course.js" defer></script>
 </head><body class="home">
 <a class="skip" href="#main">跳到正文</a>
 <header class="mast"><div class="wrap mast-in">
 <a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
-<nav aria-label="主要导航"><a href="index.html#chapters">课程目录</a><a href="index.html#lab">试算等待时间</a><a href="index.html#resources">工作表</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="主要导航"><a href="index.html#chapters">全书目录</a><a href="data.html">数据来源</a><a href="index.html#resources">练习与附录</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
-<main class="wrap" id="main">
-<section class="hero" aria-labelledby="course-title">
-<div class="intro">
-<p class="kicker">BIG SLEEP COURSE <i>101</i></p>
-<h1 id="course-title">大眠理论</h1>
-<p class="tag">模型越来越强，今天还该亲自练什么？</p>
-<p class="lead">从一份隔夜的实验报告出发，讨论何时动手、何时等待，怎样交接工作和独立核验结果。</p>
-<div class="actions"><a class="primary" href="practice.html">开始第一章 <span aria-hidden="true">→</span></a>
-<a class="under" href="challenge.html">先做十分钟盲审 ↗</a></div>
-</div>
+<main id="main">
+<div class="night"><div class="wrap cover">
+<div class="opening"><p class="over">BIG SLEEP THEORY　 /　 101</p>
+<h1>大眠理论</h1>
+<h2>如果明年的 AI 能做得更好，<br>今天还值得花时间学吗？</h2>
+<p>写给学生和职场新人。用课堂实验和工作记录，讨论今天该练什么，哪些事可以等下一代模型。</p>
+<div class="actions"><a class="primary" href="idea.html">开始阅读　→</a><a href="#chapters">浏览 40 节目录 ↓</a></div></div>
+<figure id="chart" class="model" data-rows="[{&quot;months&quot;:&quot;0.5&quot;,&quot;best&quot;:&quot;0&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;0&quot;,&quot;fixed&quot;:&quot;0&quot;,&quot;always&quot;:&quot;-784&quot;,&quot;cost_best&quot;:&quot;0&quot;,&quot;cost_release&quot;:&quot;0&quot;,&quot;cost_smooth&quot;:&quot;0&quot;,&quot;cost_fixed&quot;:&quot;0&quot;,&quot;cost_always&quot;:&quot;-365&quot;},{&quot;months&quot;:&quot;1&quot;,&quot;best&quot;:&quot;0&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;0&quot;,&quot;fixed&quot;:&quot;0&quot;,&quot;always&quot;:&quot;-365&quot;,&quot;cost_best&quot;:&quot;2&quot;,&quot;cost_release&quot;:&quot;0&quot;,&quot;cost_smooth&quot;:&quot;0&quot;,&quot;cost_fixed&quot;:&quot;0&quot;,&quot;cost_always&quot;:&quot;-155&quot;},{&quot;months&quot;:&quot;2&quot;,&quot;best&quot;:&quot;2&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;0&quot;,&quot;fixed&quot;:&quot;0&quot;,&quot;always&quot;:&quot;-155&quot;,&quot;cost_best&quot;:&quot;11&quot;,&quot;cost_release&quot;:&quot;0&quot;,&quot;cost_smooth&quot;:&quot;-51&quot;,&quot;cost_fixed&quot;:&quot;-10&quot;,&quot;cost_always&quot;:&quot;-50&quot;},{&quot;months&quot;:&quot;3&quot;,&quot;best&quot;:&quot;7&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;0&quot;,&quot;fixed&quot;:&quot;0&quot;,&quot;always&quot;:&quot;-85&quot;,&quot;cost_best&quot;:&quot;19&quot;,&quot;cost_release&quot;:&quot;0&quot;,&quot;cost_smooth&quot;:&quot;-11&quot;,&quot;cost_fixed&quot;:&quot;-18&quot;,&quot;cost_always&quot;:&quot;-16&quot;},{&quot;months&quot;:&quot;4&quot;,&quot;best&quot;:&quot;11&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;-51&quot;,&quot;fixed&quot;:&quot;-10&quot;,&quot;always&quot;:&quot;-50&quot;,&quot;cost_best&quot;:&quot;27&quot;,&quot;cost_release&quot;:&quot;2&quot;,&quot;cost_smooth&quot;:&quot;13&quot;,&quot;cost_fixed&quot;:&quot;-6&quot;,&quot;cost_always&quot;:&quot;2&quot;},{&quot;months&quot;:&quot;6&quot;,&quot;best&quot;:&quot;19&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;-11&quot;,&quot;fixed&quot;:&quot;-18&quot;,&quot;always&quot;:&quot;-16&quot;,&quot;cost_best&quot;:&quot;39&quot;,&quot;cost_release&quot;:&quot;30&quot;,&quot;cost_smooth&quot;:&quot;32&quot;,&quot;cost_fixed&quot;:&quot;3&quot;,&quot;cost_always&quot;:&quot;19&quot;},{&quot;months&quot;:&quot;8&quot;,&quot;best&quot;:&quot;27&quot;,&quot;release&quot;:&quot;2&quot;,&quot;smooth&quot;:&quot;13&quot;,&quot;fixed&quot;:&quot;-6&quot;,&quot;always&quot;:&quot;2&quot;,&quot;cost_best&quot;:&quot;50&quot;,&quot;cost_release&quot;:&quot;45&quot;,&quot;cost_smooth&quot;:&quot;45&quot;,&quot;cost_fixed&quot;:&quot;17&quot;,&quot;cost_always&quot;:&quot;28&quot;},{&quot;months&quot;:&quot;12&quot;,&quot;best&quot;:&quot;39&quot;,&quot;release&quot;:&quot;30&quot;,&quot;smooth&quot;:&quot;32&quot;,&quot;fixed&quot;:&quot;3&quot;,&quot;always&quot;:&quot;19&quot;,&quot;cost_best&quot;:&quot;62&quot;,&quot;cost_release&quot;:&quot;59&quot;,&quot;cost_smooth&quot;:&quot;61&quot;,&quot;cost_fixed&quot;:&quot;38&quot;,&quot;cost_always&quot;:&quot;37&quot;},{&quot;months&quot;:&quot;16&quot;,&quot;best&quot;:&quot;50&quot;,&quot;release&quot;:&quot;45&quot;,&quot;smooth&quot;:&quot;45&quot;,&quot;fixed&quot;:&quot;17&quot;,&quot;always&quot;:&quot;28&quot;,&quot;cost_best&quot;:&quot;70&quot;,&quot;cost_release&quot;:&quot;68&quot;,&quot;cost_smooth&quot;:&quot;69&quot;,&quot;cost_fixed&quot;:&quot;52&quot;,&quot;cost_always&quot;:&quot;41&quot;},{&quot;months&quot;:&quot;24&quot;,&quot;best&quot;:&quot;62&quot;,&quot;release&quot;:&quot;59&quot;,&quot;smooth&quot;:&quot;61&quot;,&quot;fixed&quot;:&quot;38&quot;,&quot;always&quot;:&quot;37&quot;,&quot;cost_best&quot;:&quot;78&quot;,&quot;cost_release&quot;:&quot;77&quot;,&quot;cost_smooth&quot;:&quot;76&quot;,&quot;cost_fixed&quot;:&quot;63&quot;,&quot;cost_always&quot;:&quot;46&quot;},{&quot;months&quot;:&quot;36&quot;,&quot;best&quot;:&quot;73&quot;,&quot;release&quot;:&quot;71&quot;,&quot;smooth&quot;:&quot;71&quot;,&quot;fixed&quot;:&quot;55&quot;,&quot;always&quot;:&quot;43&quot;,&quot;cost_best&quot;:&quot;84&quot;,&quot;cost_release&quot;:&quot;83&quot;,&quot;cost_smooth&quot;:&quot;82&quot;,&quot;cost_fixed&quot;:&quot;69&quot;,&quot;cost_always&quot;:&quot;48&quot;}]">
+<div class="caption"><span>历史模拟　·　34 条价格记录</span><a href="data.html">表 7 ↗</a></div>
+<h2>等到新模型，能提早完工吗？</h2>
+<div class="picker"><label for="duration">现在开工要多久？</label><select id="duration"><option>12 个月</option></select></div>
+<div class="goals" role="group" aria-label="比较目标"><button data-cost="" aria-pressed="true">只看完工时间</button><button data-cost="cost_" aria-pressed="false">同时计入劳动成本</button></div>
+<div class="bars" aria-live="polite"></div>
+<p class="take" aria-live="polite">一年项目按剩余工期决定，模拟中平均比立刻开始少用约 3.6 个月。</p>
+<figcaption>假定开工后不能换工具，开工前价格降一半，工期也减半。<a href="timing.html#s3">怎样读这张图？</a></figcaption>
+<noscript><a href="data.html">查看数据表</a></noscript>
+</figure>
+
+</div></div>
+<div class="wrap">
+<nav class="paths" aria-label="按问题阅读">
+<a href="school.html"><small>我还在读书　↗</small>作业会做了，考试呢？</a>
+<a href="work.html"><small>我刚开始工作　↗</small>AI 到底帮谁省了时间？</a>
+<a href="career.html#s4"><small>我关心社会影响　↗</small>省下来的时间去了哪里？</a>
+</nav>
+<section id="chapters"><div class="contents"><h2>全书目录</h2><a href="data.html">图表索引与数据下载 ↗</a></div>
+<div class="index"><div class="part"><span>01</span>理解大眠</div><section class="topic"><h3><a href="idea.html"><small>第一章</small>大眠理论究竟在等什么 <i>↗</i></a></h3><a href="idea.html#s1"><span>1.1</span>等工具、交给工具、自己休息</a><a href="idea.html#s2"><span>1.2</span>为什么模型进步会改变开工时间</a><a href="idea.html#s3"><span>1.3</span>用模型换代衡量时间，有什么用</a><a href="idea.html#s4"><span>1.4</span>立项前后，等一天的代价有什么不同</a></section><section class="topic"><h3><a href="sources.html"><small>第二章</small>那些漂亮的曲线从哪里来 <i>↗</i></a></h3><a href="sources.html#s1"><span>2.1</span>追踪同一种能力的最低价格</a><a href="sources.html#s2"><span>2.2</span>从真实价格到假想工期</a><a href="sources.html#s3"><span>2.3</span>模型能独立做多久的工作</a><a href="sources.html#s4"><span>2.4</span>跨领域的图表能说明多少</a></section><div class="part"><span>02</span>在学校和职场</div><section class="topic"><h3><a href="school.html"><small>第三章</small>学生该把哪些练习留给自己 <i>↗</i></a></h3><a href="school.html#s1"><span>3.1</span>为什么作业进步了，考试反而退步</a><a href="school.html#s2"><span>3.2</span>什么时候让 AI 提示，什么时候让它直接做</a><a href="school.html#s3"><span>3.3</span>为什么读懂一段代码还不够</a><a href="school.html#s4"><span>3.4</span>一个学期里怎样看见自己在进步</a></section><section class="topic"><h3><a href="work.html"><small>第四章</small>入职第一年，谁从 AI 中获益 <i>↗</i></a></h3><a href="work.html#s1"><span>4.1</span>客服新人怎样借用同事的经验</a><a href="work.html#s2"><span>4.2</span>写一份报告究竟省多少时间</a><a href="work.html#s3"><span>4.3</span>为什么有经验的开发者反而慢了</a><a href="work.html#s4"><span>4.4</span>怎样给自己的工作计时</a></section><div class="part"><span>03</span>几个月到几年</div><section class="topic"><h3><a href="timing.html"><small>第五章</small>等到什么时候才值得开工 <i>↗</i></a></h3><a href="timing.html#s1"><span>5.1</span>画出自己的学习曲线和工具的进步曲线</a><a href="timing.html#s2"><span>5.2</span>等一个月，工作量能少多少</a><a href="timing.html#s3"><span>5.3</span>把不同规则放回历史，哪一种表现好</a><a href="timing.html#s4"><span>5.4</span>自己能中途换工具，结论怎样改变</a></section><section class="topic"><h3><a href="career.html"><small>第六章</small>选方向时，哪些投入可以带走 <i>↗</i></a></h3><a href="career.html#s1"><span>6.1</span>专用系统领先多久</a><a href="career.html#s2"><span>6.2</span>把作品集做成换工具也能读懂的材料</a><a href="career.html#s3"><span>6.3</span>有竞争者的时候，为什么大家会提早动手</a><a href="career.html#s4"><span>6.4</span>个人省下的时间，社会能得到多少</a></section><div class="part"><span>04</span>让 AI 独立工作</div><section class="topic"><h3><a href="prepare.html"><small>第七章</small>开工前先把问题拆明白 <i>↗</i></a></h3><a href="prepare.html#s1"><span>7.1</span>把任务拆到别人能够独立检查</a><a href="prepare.html#s2"><span>7.2</span>先做最有可能改变方案的一步</a><a href="prepare.html#s3"><span>7.3</span>怎么知道一项工作可以完全交出去</a><a href="prepare.html#s4"><span>7.4</span>离开前，把什么写进交接单</a></section><section class="topic"><h3><a href="agents.html"><small>第八章</small>人离开后，AI 能做完什么 <i>↗</i></a></h3><a href="agents.html#s1"><span>8.1</span>哪些工作适合同时做</a><a href="agents.html#s2"><span>8.2</span>多一个智能体，代价增加多少</a><a href="agents.html#s3"><span>8.3</span>人什么时候可以离开</a><a href="agents.html#s4"><span>8.4</span>八小时后，为什么还在等待授权</a></section><div class="part"><span>05</span>重新开工与汇报</div><section class="topic"><h3><a href="updates.html"><small>第九章</small>什么变化值得重新开工 <i>↗</i></a></h3><a href="updates.html#s1"><span>9.1</span>大版本发布，先试自己上次失败的任务</a><a href="updates.html#s2"><span>9.2</span>小更新引起的误报</a><a href="updates.html#s3"><span>9.3</span>只开放预约，什么时候结束等待</a><a href="updates.html#s4"><span>9.4</span>导师或主管来找你，怎样恢复进度</a></section><section class="topic"><h3><a href="results.html"><small>第十章</small>怎样为等待和成果答辩 <i>↗</i></a></h3><a href="results.html#s1"><span>10.1</span>等了三个月，哪些经历算得上观察</a><a href="results.html#s2"><span>10.2</span>改了方向，如何解释原来的判断</a><a href="results.html#s3"><span>10.3</span>两分钟口头报告，讲清一个百分数</a><a href="results.html#s4"><span>10.4</span>关掉 AI 以后，能回答哪些追问</a></section></div></section>
+<section id="resources" class="band resources">
+<div class="shelf-title"><p class="kicker">APPENDIX</p><h2>练习与附录</h2><p>以下是教学案例。用构造的任务练习检查一份 AI 报告，再试着写自己的交接单。</p><a class="under" href="pairs.csv" download>下载 40 条教学记录 ↓</a></div>
+<div class="resource-grid"><a class="resource" href="challenge.html"><b>十分钟盲审 <span aria-hidden="true">↗</span></b><span>核对四个案例，找出可以交接的一项。</span></a><a class="resource" href="reproduce.html"><b>复算指南 <span aria-hidden="true">↗</span></b><span>用 Python 复算分数，给程序制造四种情况。</span></a><a class="resource" href="handoff.html"><b>离开前的交接单 <span aria-hidden="true">↗</span></b><span>记录目标、权限、停止条件和手算样例。</span></a><a class="resource" href="review.html"><b>早晨的复核与恢复记录 <span aria-hidden="true">↗</span></b><span>从原始记录回到结论，决定接下来做什么。</span></a><a class="resource" href="teaching.html"><b>教学安排 <span aria-hidden="true">↗</span></b><span>五次讨论课和十六周教学计划。</span></a><a class="resource" href="contribute.html"><b>参与编写 ↗</b><span>核对来源，提出反例或改进程序。</span></a></div></section>
+<div class="hero drills"><div class="cases"><h2>教学案例</h2><p>从红蓝按钮的两种顺序学会检查一份评测。</p><a href="practice.html">1　哪些能力值得亲自练 ↗</a><a href="wait.html">2　今天动手，还是等下一代模型 ↗</a><a href="delegate.html">3　睡前怎样交代一项研究 ↗</a><a href="return.html">4　什么情况值得叫醒你 ↗</a><a href="defend.html">5　醒来后如何为结果答辩 ↗</a></div>
 <figure class="report">
 <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <figcaption><span>教学实验　/　20 对视频</span><h2>新版真的进步了吗？</h2><p>每对视频只调换按键顺序。模型要判断先按红键还是蓝键。</p></figcaption>
@@ -37,14 +58,10 @@
 <p class="hint" id="pair-note">每列代表一对视频。亮点表示这条答对了。</p>
 <a class="report-source" href="defend.html">查看随课数据的计算过程 <span aria-hidden="true">↗</span></a>
 </figure>
-</section>
-<section id="chapters" class="band chapters">
-<div class="shelf-title"><p class="kicker">01　/　READ</p><h2>五章讲义</h2><p>同一组红蓝按钮视频，五次不同的研究决定。</p><a class="under" href="teaching.html">查看教学安排 ↗</a></div>
-<div class="listing"><a class="row" href="practice.html"><span class="num">01</span><span><b>哪些能力值得亲自练</b><span class="dek">用一个反例，检查自己是否能判断 AI 的回答。</span></span><span class="arrow" aria-hidden="true">↗</span></a><a class="row" href="wait.html"><span class="num">02</span><span><b>今天动手，还是等下一代模型</b><span class="dek">同时计算完成时间和错过期限的可能性。</span></span><span class="arrow" aria-hidden="true">↗</span></a><a class="row" href="delegate.html"><span class="num">03</span><span><b>睡前怎样交代一项研究</b><span class="dek">先交出两组数据，看程序遇到缺项会怎么做。</span></span><span class="arrow" aria-hidden="true">↗</span></a><a class="row" href="return.html"><span class="num">04</span><span><b>什么情况值得叫醒你</b><span class="dek">分清需要通知、可以等待和应当暂停的操作。</span></span><span class="arrow" aria-hidden="true">↗</span></a><a class="row" href="defend.html"><span class="num">05</span><span><b>醒来后如何为结果答辩</b><span class="dek">从四十条预测出发，解释两个相反的排名。</span></span><span class="arrow" aria-hidden="true">↗</span></a></div>
-</section>
+</div>
 <section id="lab" class="lab">
-<p class="kicker">02　/　EXPERIMENT</p>
-<div class="lab-title"><h2>等新模型能省几天？</h2><a class="under" href="wait.html">回到第二章 ↗</a></div>
+<p class="kicker">假设练习</p>
+<div class="lab-title"><h2>等新模型能省几天？</h2><a class="under" href="wait.html">查看计算假设 ↗</a></div>
 <p class="lab-context">现在开始需要 10 天。若新版可用，只需 3 天。两种方案都含 2 天共用准备工作。试着改动条件，比较平均用时和按时完成的概率。</p>
 <div class="experiment">
 <form id="controls" aria-label="修改等待条件">
@@ -66,13 +83,9 @@
 </div>
 </div>
 </section>
-<section id="resources" class="band resources">
-<div class="shelf-title"><p class="kicker">03　/　PRACTICE</p><h2>练习与工作表</h2><p>用教学数据手算或复查，也可以换成自己的题目。</p><a class="under" href="pairs.csv" download>下载 40 条教学记录 ↓</a></div>
-<div class="resource-grid"><a class="resource" href="challenge.html"><b>十分钟盲审 <span aria-hidden="true">↗</span></b><span>核对四个案例，找出可以交接的一项。</span></a><a class="resource" href="reproduce.html"><b>复算指南 <span aria-hidden="true">↗</span></b><span>用 Python 复算分数，给程序制造四种情况。</span></a><a class="resource" href="handoff.html"><b>离开前的交接单 <span aria-hidden="true">↗</span></b><span>记录目标、权限、停止条件和手算样例。</span></a><a class="resource" href="review.html"><b>早晨的复核与恢复记录 <span aria-hidden="true">↗</span></b><span>从原始记录回到结论，决定接下来做什么。</span></a><a class="resource" href="teaching.html"><b>教学安排 <span aria-hidden="true">↗</span></b><span>五次讨论课和十六周教学计划。</span></a><a class="resource" href="contribute.html"><b>一起改进课程 <span aria-hidden="true">↗</span></b><span>提出反例、校对材料或完善程序。</span></a></div>
-</section>
 <aside class="thanks"><img src="moon.svg" alt="" width="38" height="38"><div><h2>致原图创作者</h2><p>课程的名字和灵感来自一张经微信转发的《大眠理论》目录图。感谢创作者让我们认真讨论模型进步以后，人的时间该怎样用。作者与首发地址仍待核实，欢迎提供公开线索。</p><a class="under" href="credits.html">创作说明与参考资料 ↗</a></div></aside>
 <noscript>本页的试算需要 JavaScript。所有讲义、数据与手算步骤都可以直接阅读。</noscript>
-</main>
+</div></main>
 
 <footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
 <div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>

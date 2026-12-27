@@ -21,7 +21,7 @@ python3 -m venv .venv
 .venv/bin/python tools/check.py
 ```
 
-讲义原文位于 chapters、worksheets、practice 目录以及项目首页的 Markdown 文件。请优先修改原文，再重新构建 docs 中的 HTML。网页模板由 tools/build.py 生成，样式与互动程序分别在 docs 的 CSS 和 JavaScript 文件中。下载后可直接用浏览器打开 docs/index.html。
+主课在 reading 目录。原版教学案例、工作表和复算练习分别放在 chapters、worksheets、practice 目录中。修改数据请同步核对 DATA.md 中的来源和单位。请优先修改原文，再重新构建 docs 中的 HTML。网页模板由 tools/build.py 生成，样式与互动程序分别在 docs 的 CSS 和 JavaScript 文件中。下载后可直接用浏览器打开 docs/index.html。
 
 提交前请核对生成的页面与原文，保留原始数据、对照条件和未通过的案例。请勿提交本地私人目录、访问凭据和未获许可的素材。
 

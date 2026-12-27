@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>人离开后，AI 能做完什么 · 大眠理论</title>
+<meta name="description" content="一份报告可以同时查六个城市的数据，却很难让六个人分别写一句话，再自动拼出一个可信的结论。要判断值不值得让多个 AI 同时工作，先看各部分之间需要交换多少信息。">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
+<script src="course.js" defer></script>
+</head><body class="reader">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap mast-in">
+<a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
+<nav aria-label="主要导航"><a href="index.html#chapters">全书目录</a><a href="data.html">数据来源</a><a href="index.html#resources">练习与附录</a><a class="git" href="https://github.com/JyiDeng/Big-Sleep-Course-101">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main" class="wrap shell"><nav class="side" aria-label="阅读目录"><h2>全书目录</h2><a href="idea.html"><small>01</small>大眠理论究竟在等什么</a><a href="sources.html"><small>02</small>那些漂亮的曲线从哪里来</a><a href="school.html"><small>03</small>学生该把哪些练习留给自己</a><a href="work.html"><small>04</small>入职第一年，谁从 AI 中获益</a><a href="timing.html"><small>05</small>等到什么时候才值得开工</a><a href="career.html"><small>06</small>选方向时，哪些投入可以带走</a><a href="prepare.html"><small>07</small>开工前先把问题拆明白</a><a href="agents.html" aria-current="page"><small>08</small>人离开后，AI 能做完什么</a><a href="updates.html"><small>09</small>什么变化值得重新开工</a><a href="results.html"><small>10</small>怎样为等待和成果答辩</a><a href="data.html">图表与数据来源</a><h2>教学案例</h2><a href="practice.html">哪些能力值得亲自练</a><a href="wait.html">今天动手，还是等下一代模型</a><a href="delegate.html">睡前怎样交代一项研究</a><a href="return.html">什么情况值得叫醒你</a><a href="defend.html">醒来后如何为结果答辩</a><h2>练习与资料</h2><a href="challenge.html">十分钟盲审</a><a href="reproduce.html">复算指南</a><a href="handoff.html">离开前的交接单</a><a href="review.html">早晨的复核与恢复记录</a><a href="teaching.html">教学安排</a><a href="credits.html">创作说明与参考资料</a><a href="contribute.html">参与改进</a></nav>
+<article class="lesson">
+<div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>第八章
+<a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/reading/08-agents.md">Markdown 原文 ↗</a></div>
+<h1>人离开后，AI 能做完什么</h1>
+<details class="jump" open><summary>本页目录</summary><a href="#s1">8.1　哪些工作适合同时做</a><a href="#s2">8.2　多一个智能体，代价增加多少</a><a href="#s3">8.3　人什么时候可以离开</a><a href="#s4">8.4　八小时后，为什么还在等待授权</a></details>
+<p>一份报告可以同时查六个城市的数据，却很难让六个人分别写一句话，再自动拼出一个可信的结论。要判断值不值得让多个 AI 同时工作，先看各部分之间需要交换多少信息。</p>
+<h2 id="s1">8.1　哪些工作适合同时做</h2>
+<p>能自行查资料、调用工具并根据结果继续处理任务的程序，通常被称为智能体。如果每个城市有独立的统计公报，可以让不同智能体分别找到原文、年份和表号。如果一个城市按常住人口统计，另一个按户籍人口统计，比较之前必须先解决定义问题。</p>
+<p>并行能缩短等待时间，也会增加汇总与核查的工作。先让两个执行者试做同一个城市，比对取数范围。定义一致以后再分头做，往往比最后统一返工容易。</p>
+<h2 id="s2">8.2　多一个智能体，代价增加多少</h2>
+<p><a href="https://www.anthropic.com/research/multi-agent-research-system">Anthropic 的研究系统工程报告</a>描述了一个主智能体负责拆题、多个子智能体并行查找的办法。在该团队内部的研究任务评测中，由 Claude Opus 4 分配任务、Claude Sonnet 4 分头执行的组合相较单个 Claude Opus 4 的表现提升了 90.2%。团队同时报告，多智能体系统消耗的文本单位大约是普通聊天的 15 倍。</p>
+<p>这两个比较的参照对象要分别看。前者与单个智能体比较，后者与普通聊天比较。它们无法相除得到每块钱多买来多少正确答案。厂商内部任务的结果也未必能用于你的一份读书报告。</p>
+<h2 id="s3">8.3　人什么时候可以离开</h2>
+<p>把一次任务从开头走到第一次真正的交付。让程序打开和正式任务相同格式的输入，写出一个结果，再从头读取刚才写出的文件。检查引用能否打开，编号能否对应，已经完成的记录在恢复时会不会重复计入。</p>
+<p>然后主动去掉一项必要输入。观察它能否保留已完成的部分，把无法处理的项目单列，并暂停受影响的总数。你已经亲眼见过它怎样应对缺项，才知道自己离开后哪些决定还在控制之中。</p>
+<h2 id="s4">8.4　八小时后，为什么还在等待授权</h2>
+<p>把程序运行的时间分成实际计算、排队和等待人的决定。三种情况在屏幕上都可能只显示任务尚未结束，需要采取的行动却不同。</p>
+<p>如果下一步是发出邮件、购买服务或改动共享原件，可以提前指定一个能停下来的位置。例如允许它准备邮件草稿和待核对的收件人清单，发出前等你确认。若整理材料只需要读取已有的公开文件，先确认它能打开必要的文件。</p>
+<blockquote>
+<p>早上检查一次昨晚的记录。总共过去多少时间，其中有多少时间真的在做事？如果大量时间都用在等同一个决定上，下次把这项决定放到交接之前。</p>
+</blockquote>
+
+<nav class="turn"><a href="prepare.html">← 开工前先把问题拆明白</a><a href="updates.html">什么变化值得重新开工 →</a></nav></article></main>
+<footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
+<div><a href="credits.html">原图致谢与参考资料</a><a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a><a href="mit.txt">MIT</a></div></footer>
+</body></html>

@@ -1,0 +1,14 @@
+<form class="explore logbook" id="effort" autocomplete="off">
+<h3>算一算自己的时间</h3>
+<p>选两次难度相近、都已达到交付标准的任务。填入你亲自花的分钟数，等待期间若能做其他事，就不计入。数据只在本页计算。</p>
+<div class="fields">
+<label>原方法的用时<input required min="1" max="1000000" type="number" inputmode="numeric"></label>
+<label>向 AI 说明任务和整理材料<input required min="0" max="1000000" type="number" inputmode="numeric"></label>
+<label>检查和返工<input required min="0" max="1000000" type="number" inputmode="numeric"></label>
+<label>协作中其他人工用时<input required min="0" max="1000000" type="number" inputmode="numeric"></label>
+<label>一次性的配置用时<input required min="0" max="1000000" type="number" inputmode="numeric"></label>
+<label>预计使用次数，含本次<input required min="1" max="1000000" type="number" inputmode="numeric"></label>
+</div>
+<div class="actions"><button class="primary" type="submit">比较总投入</button><button type="reset" class="reset">清空</button></div>
+<output aria-live="polite">如果某一步没有花时间，请填 0。请用整数填写。</output>
+</form>

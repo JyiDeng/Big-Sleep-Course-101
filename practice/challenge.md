@@ -64,4 +64,4 @@
 
 如果你把丙也全部退回，试着写出你究竟还缺哪一项证据。能接纳一份范围明确的正确结果，也是独立判断的一部分。
 
-[开始第一章](../chapters/01-practice.md)　·　[复制交接单](../worksheets/handoff.md)
+[开始教学案例一](../chapters/01-practice.md)　·　[复制交接单](../worksheets/handoff.md)

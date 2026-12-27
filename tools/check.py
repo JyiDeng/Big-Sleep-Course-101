@@ -40,7 +40,7 @@ def main():
     for i, (source, path, _, _) in enumerate(PAGES):
         assert (OUT / path).read_text(encoding="utf-8") == reading_page(i), source
     assert (OUT / "index.html").read_text(encoding="utf-8") == home_page()
-    for source in ("LICENSE", "LICENSE-CODE", "data/pairs.csv"):
+    for source in ("LICENSE", "LICENSE-CODE", "data/pairs.csv", "data/prices.csv", "data/horizon.csv", "data/timing.csv"):
         assert (ROOT / source).read_bytes() == (OUT / LINKS[source]).read_bytes()
     checked = 0
     for path, page in pages.items():
@@ -70,6 +70,16 @@ def main():
             checked += 1
         if file.parent.name == "chapters":
             assert len(re.findall(r"^## [1-5]\.[1-4]　", raw, re.MULTILINE)) == 4
+        if file.parent.name == "reading":
+            number = int(file.name[:2])
+            assert re.findall(r"^## ([0-9]+[.][0-9])　", raw, re.MULTILINE) == [f"{number}.{i}" for i in range(1,5)]
+    assert len(list((ROOT / "reading").glob("*.md"))) == 10
+    for name, expected in (("prices",34), ("timing",11), ("horizon",26)):
+        with (ROOT / f"data/{name}.csv").open(encoding="utf-8") as f:
+            series=list(csv.DictReader(f))
+        assert len(series)==expected
+        if name=="prices":
+            assert sum(int(v["records"])-1 for v in series)==119
     with (ROOT / "data/pairs.csv").open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     assert len(rows) == 40
@@ -77,7 +87,7 @@ def main():
     assert rendered == {"old": [2]*17 + [0]*3, "new": [2]*16 + [1]*4}
     for source in list((ROOT / "practice").glob("*.py")) + list((ROOT / "tools").glob("*.py")):
         ast.parse(source.read_text(encoding="utf-8"))
-    print(f"Checked {len(pages)} pages, {checked} references, 5 chapters and {len(rows)} predictions.")
+    print(f"Checked {len(pages)} pages, {checked} references, 10 chapters, 5 workshops and {len(rows)} predictions.")
 
 
 if __name__ == "__main__":

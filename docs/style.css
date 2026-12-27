@@ -105,6 +105,8 @@ summary{color:var(--leaf);font-weight:600;list-style-position:inside}
 .thanks{background:#f1f5ff;border-radius:12px;gap:23px;align-items:start;padding:32px 37px;margin-bottom:64px}
 .thanks h2{font-size:21px;margin:5px 0}
 .thanks p{font-size:15px;margin:6px 0 9px;max-width:780px}
+.thanks img,.lesson img[src="big-sleep-contents.jpg"]{display:block;border-radius:6px;box-shadow:0 2px 12px #15295818}
+.lesson img[src="big-sleep-contents.jpg"]{width:min(100%,540px);height:auto;aspect-ratio:2/3}
 .foot{padding:30px 0 44px;border-top:1px solid var(--line);color:var(--muted);gap:10px;font-size:13px}
 .foot>div{gap:17px}
 .foot b{color:var(--ink);font:700 17px var(--title)}
@@ -186,7 +188,7 @@ code{font-family:var(--mono)}
 .experiment{gap:30px;margin-top:24px}.compare,.axis{grid-template-columns:27% 49% 24%}
 #advice{font-size:15px}.resource-grid{grid-template-columns:1fr;gap:17px}
 .resource{padding-bottom:16px}.resource>span{font-size:14px}
-.thanks{padding:22px 19px;gap:0;margin-bottom:42px}.thanks img{display:none}.thanks h2{font-size:20px}
+.thanks{padding:22px 19px;gap:16px;margin-bottom:42px;flex-direction:column}.thanks img{width:156px;height:auto}.thanks h2{font-size:20px}
 .byline{gap:7px;font-size:13px}.source{font-size:12px}
 .lesson h1{font-size:30px}.lesson h2{font-size:22px}.lesson blockquote{padding:13px 16px}
 th,td{padding:10px;font-size:14px;min-width:5.7em}

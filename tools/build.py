@@ -39,6 +39,7 @@ REFERENCE = [("DATA.md", "data.html", "图表与数据来源", "论文图表索�
 PAGES = CHAPTERS + REFERENCE + PRACTICE + MORE
 LINKS = {s: d for s, d, _, _ in PAGES}
 LINKS.update({"README.md": "index.html", "docs/index.html": "index.html",
+              "docs/big-sleep-contents.jpg": "big-sleep-contents.jpg",
               "data/pairs.csv": "pairs.csv", "LICENSE": "cc-by.txt", "LICENSE-CODE": "mit.txt"})
 
 
@@ -82,6 +83,8 @@ def render(source):
         for t in token.children or []:
             if t.type == "link_open":
                 t.attrSet("href", rebase(source, t.attrGet("href")))
+            if t.type == "image":
+                t.attrSet("src", rebase(source, t.attrGet("src")))
             if t.type == "html_inline":
                 raise ValueError("Use plain Markdown")
     content = MD.renderer.render(tokens, MD.options, {})

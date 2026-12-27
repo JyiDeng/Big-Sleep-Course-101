@@ -98,37 +98,76 @@ if (document.getElementById("pair-data")) {
     });
     recalculate();
 }
+function entryField(prompt) {
+    const entry = document.createElement("textarea");
+    entry.setAttribute("autocomplete", "off");
+    entry.setAttribute("aria-label", prompt);
+    entry.rows = 2;
+    return entry;
+}
+
+function chapterRecord(heading) {
+    const table = heading.parentElement.querySelector("#exercise ~ .table-scroll table");
+    const sheet = document.createElement("div");
+    sheet.className = "record";
+    const header = document.createElement("div");
+    header.className = "record-header";
+    const title = document.createElement("strong");
+    title.textContent = "我的记录";
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    const examples = document.createElement("div");
+    examples.id = "record-fields";
+    toggle.setAttribute("aria-controls", examples.id);
+    function showSamples(show) {
+        toggle.textContent = show ? "收起填写示例" : "查看填写示例";
+        toggle.setAttribute("aria-expanded", String(show));
+        for (const sample of examples.querySelectorAll("small")) sample.hidden = !show;
+    }
+    toggle.onclick = () => showSamples(toggle.getAttribute("aria-expanded") !== "true");
+    header.append(title, toggle);
+    for (const row of table.tBodies[0].rows) {
+        const prompt = row.cells[0].textContent.trim();
+        const field = document.createElement("label");
+        const sample = document.createElement("small");
+        sample.textContent = "例　" + row.cells[1].textContent;
+        field.append(prompt, sample, entryField(prompt));
+        examples.append(field);
+    }
+    // Let readers attempt the school exercise before seeing worked answers.
+    showSamples(!heading.parentElement.querySelector("#exercise ~ details"));
+    sheet.append(header, examples);
+    table.closest(".table-scroll").replaceWith(sheet);
+    return sheet;
+}
+
 function activateWorksheet() {
     const article = document.querySelector(".lesson");
-    if (!article || !["handoff.html", "review.html"].includes(location.pathname.split("/").pop())) return;
+    if (!article) return;
+    const exercise = article.querySelector("#exercise");
     const blanks = [...article.querySelectorAll("td")].filter(td => td.textContent.trim() === "待填");
-    if (!blanks.length) return;
+    if (!exercise && !blanks.length) return;
     const panel = document.createElement("div");
     panel.className = "worksheet-tools";
     const message = document.createElement("p");
-    message.textContent = "可以直接填写。页面不上传也不保存答案，离开前请下载文本。";
+    message.textContent = "记录只在当前页面显示。离开前请下载，之后可在文本文件里接着写。";
     const save = document.createElement("button");
     save.type = "button";
     save.className = "reset";
     save.textContent = "下载我的记录 ↓";
     panel.append(message, save);
-    article.querySelector(".jump").after(panel);
+    if (exercise) chapterRecord(exercise).append(panel);
+    else article.querySelector(".jump").after(panel);
     for (const cell of blanks) {
-        const entry = document.createElement("textarea");
-        entry.placeholder = "在这里填写";
-        entry.setAttribute("autocomplete", "off");
-        entry.setAttribute("spellcheck", "false");
-        entry.rows = 2;
         const table = cell.closest("table");
         const prompt = cell.parentElement.cells[0].textContent + " " + table.rows[0].cells[cell.cellIndex].textContent;
-        entry.setAttribute("aria-label", prompt);
-        cell.replaceChildren(entry);
+        cell.replaceChildren(entryField(prompt));
     }
     save.addEventListener("click", () => {
-        const title = article.querySelector("h1").textContent;
+        const title = (exercise || article.querySelector("h1")).textContent;
         const lines = [title, ""];
         for (const entry of article.querySelectorAll("textarea")) {
-            lines.push(entry.getAttribute("aria-label"), entry.value.trim() || "未填写", "");
+            lines.push(entry.getAttribute("aria-label"), entry.value.trim(), "");
         }
         const url = URL.createObjectURL(new Blob([lines.join("\n")], {type: "text/plain;charset=utf-8"}));
         const link = document.createElement("a");
@@ -175,15 +214,26 @@ for (const view of document.querySelectorAll(".model")) {
         const r = rows[select.selectedIndex];
         const key = view.querySelector("[aria-pressed=true]").dataset.cost;
         const base = Number(r.months) * (key ? 2 : 1);
-        const names = ["立刻开始","总等下一次降价","提前定日期","按剩余工期决定"];
+        const names = [
+            "今天就开工",
+            "等到第一次降价，当天开工",
+            "按以往降价速度选定开工日，不再改期",
+            "今天先估算工期，每次降价再决定要不要等"
+        ];
         const values = [0, r[key+"always"], r[key+"fixed"], r[key+"release"]];
         const amounts = values.map(v => base * (100 - v) / 100);
-        const unit = key ? "月当量" : "个月";
+        const unit = key ? "分" : "个月";
+        view.querySelector(".measure").textContent = key ?
+            "从今天起，等一个月计 1 分，工作一个月计 2 分。越低越好。" :
+            "从今天算到做完。平均用时包括等待。";
         bars(view.querySelector(".bars"), names.map((n,i)=>[n,amounts[i]]), unit);
         const saved = base - amounts[3];
-        const label = key ? "总成本按等待月数加两倍工作月数计。" : "用时包含等待。";
-        const result = saved === 0 ? "与立刻开始相同" : "比立刻开始" + (saved>0?"少":"多") + "约 " + decimal(Math.abs(saved)) + " " + unit;
-        view.querySelector(".take").textContent = label + "按剩余工期决定，平均" + result + "。";
+        const rule = "等一个月能省多少工作时间？预计超过" + (key ? "半" : "一") + "个月才等。";
+        const diff = saved === 0 ? "与今天开工相同。" :
+            "比今天开工" + (saved > 0 ? (key ? "少" : "早") : (key ? "多" : "晚")) +
+            "约 " + decimal(Math.abs(saved)) + " " + unit + (key ? "。" : "做完。");
+        const result = "第四种办法平均" + (key ? "得 " : "用 ") + decimal(amounts[3]) + " " + unit + "，" + diff;
+        view.querySelector(".take").replaceChildren(rule, document.createElement("br"), result);
     }
     toggles.forEach(b=>b.onclick=()=>{
         toggles.forEach(t=>t.setAttribute("aria-pressed", String(t===b)));
@@ -206,7 +256,7 @@ for (const view of document.querySelectorAll(".explore[data-rows]")) {
             more.textContent = (r.unit==="million_tokens"?"按每百万个文本单位":"按整套测试")+"计价。从 "+r.start+" 起观察 "+r.watched_months+" 个月，最后一次降价距起点 "+r.span_months+" 个月，共降价 "+(r.records-1)+" 次。";
         } else {
             bars(target,[["成功率 50%",+r.p50_minutes],["成功率 80%",+r.p80_minutes]],"分钟");
-            more.textContent = "横条表示人类专家完成相应任务所需的时间。"+(r.record?"发布时，这个模型刷新了表中 50% 时间跨度的纪录。":"该模型发布时，表中已有模型的 50% 时间跨度更长。");
+            more.textContent = "横条表示人类专家完成相应任务所需的时间。"+(r.record?"发布时，这个模型刷新了表中 50% 时间跨度的纪录。":"该模型发布时没有刷新 50% 时间跨度的纪录。");
         }
         target.append(more);
     }
@@ -217,15 +267,20 @@ const effort = document.querySelector("#effort");
 if (effort) {
     const result = effort.querySelector("output");
     const initial = result.textContent;
+    effort.querySelector("[data-example]").onclick = () => {
+        const example = [60, 10, 35, 5, 20, 4];
+        effort.querySelectorAll("input").forEach((field, i) => { field.value = example[i]; });
+        effort.requestSubmit();
+    };
     effort.oninput = effort.onreset = () => { result.textContent = initial; };
     effort.onsubmit = event => {
         event.preventDefault();
         const [solo, brief, review, other, setup, n] = [...effort.querySelectorAll("input")].map(x=>x.valueAsNumber);
         const each = brief + review + other;
         const net = (solo-each)*n - setup;
-        const note = net === 0 ? "两种方法总用时相同。" : "协作共" + (net>0?"少":"多") + "用 " + Math.abs(net) + " 分钟。";
-        const threshold = solo>each ? "用时不变时，从第 " + (Math.floor(setup/(solo-each))+1) + " 次起，累计节约的时间超过配置用时。" :
-          "单次协作用时没有减少，重复使用也不会节省总时间。";
-        result.textContent = "按 " + n + " 次计算，原方法用 " + solo*n + " 分钟，协作用 " + (setup+each*n) + " 分钟，包含一次性配置。" + note + threshold + "一次观察不能说明以后每次都一样。";
+        const note = net === 0 ? "两种方法总用时相同。" : "用 AI 共" + (net>0?"少":"多") + "用 " + Math.abs(net) + " 分钟。";
+        const threshold = solo>each ? "如果每次花的时间相同，从第 " + (Math.floor(setup/(solo-each))+1) + " 次起，省下的时间就超过了最初设置所用的时间。" :
+          "这次用 AI 没有节省时间。如果以后的用时相同，多做几次也不会更快。";
+        result.textContent = "按 " + n + " 次计算，原方法用 " + solo*n + " 分钟，用 AI 共花 " + (setup+each*n) + " 分钟，已计入首次设置。" + note + threshold;
     };
 }

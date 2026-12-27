@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>等到什么时候才值得开工 · 大眠理论</title>
-<meta name="description" content="同样的一次模型更新，可能让四个月的项目晚两个月完成，却让一年的项目提前两个月以上。项目越大，新工具能替你节约的总时间通常也越多。等待一个月的代价却始终是一个月。">
+<meta name="description" content="假设今天是 2025 年 5 月，你刚接到一个项目。用今天的 AI 做，预计要花一年。项目一旦开始，团队就得一直用同一款模型。你愿意等到 8 月，看看那时有没有更便宜的选择吗？">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="style.css"><link rel="icon" href="moon.svg" type="image/svg+xml">
 <script src="course.js" defer></script>
@@ -18,76 +18,142 @@
 <div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>第五章
 <a class="source" href="https://github.com/JyiDeng/Big-Sleep-Course-101/blob/main/reading/05-timing.md">Markdown 原文 ↗</a></div>
 <h1>等到什么时候才值得开工</h1>
-<details class="jump" open><summary>本页目录</summary><a href="#s1">5.1　画出自己的学习曲线和工具的进步曲线</a><a href="#s2">5.2　等一个月，工作量能少多少</a><a href="#s3">5.3　把不同规则放回历史，哪一种表现好</a><a href="#s4">5.4　自己能中途换工具，结论怎样改变</a></details>
-<p>同样的一次模型更新，可能让四个月的项目晚两个月完成，却让一年的项目提前两个月以上。项目越大，新工具能替你节约的总时间通常也越多。等待一个月的代价却始终是一个月。</p>
+<p>假设今天是 2025 年 5 月，你刚接到一个项目。用今天的 AI 做，预计要花一年。项目一旦开始，团队就得一直用同一款模型。你愿意等到 8 月，看看那时有没有更便宜的选择吗？</p>
+<p>到了 8 月，你拿到一份新报价。按新价格估算，这时开工预计要做 9.1 个月。你已经等了大约三个月，现在开工，和 5 月直接开工差不多同时做完。那你会不会继续等？</p>
+<p>这两个问题来自论文里的同一个例子。研究者有历次报价，可以事后比较哪天开工最好。身处 5 月的团队只知道当时的价格，所以我们要找一种在当时就能用的办法。</p>
+<details class="jump" open><summary>本页目录</summary><a href="#s1">5.1　画出自己的学习曲线和工具的进步曲线</a><a href="#s2">5.2　等一个月，工作量能少多少</a><a href="#s3">5.3　把不同规则放回历史，哪一种表现好</a><a href="#s4">5.4　自己能中途换工具，结论怎样改变</a><a class="exercise-link" href="#exercise">练习　算出自己最晚哪天要开始 →</a></details>
 <h2 id="s1">5.1　画出自己的学习曲线和工具的进步曲线</h2>
-<p>先定一项共同任务和最低质量要求。例如，给一篇资料写摘要，读者能在原文里找到每个关键数字。每隔一段时间换一篇难度相近的资料，自己独立完成一次，再用当前工具完成另一篇难度相当的摘要。两边都记录达到合格标准的时间，工具一侧要计入人工核对和返工。</p>
-<p>如果横轴都用日期，纵轴都用合格所需的分钟数，两条线才有可解释的交点。如果你画的是个人考试分数和模型调用价格，它们的相交位置会随两个坐标轴的刻度改变。</p>
-<p>交点只能回答现在哪种办法更快。要决定今天是否推迟工作，还要比较从今天起到交付的全部时间。</p>
+<p>如果你想知道自己写摘要和用 AI 辅助写摘要，哪一种更快，可以每隔两周选两篇长度和难度相近的文章。一篇独立写，一篇用当时可用的 AI 辅助写。两篇都要求读者能在原文中找到摘要里的每个关键数字。</p>
+<p>把日期标在横轴上，把写出合格摘要所用的分钟数标在纵轴上。使用 AI 时，把检查出处和修改的时间也算进去。每次各记一个点，分别连起来，就能看到两种写法用了多久。</p>
+<p>两条线相交，说明那时两种方法用时相近。如果一条画考试成绩，另一条画模型价格，只要改一下刻度，交点就会移动。这样的交点没有办法告诉你该在哪天开工。</p>
+<p>即使下个月的工具更快，你也要把等它的这一个月加回去，才能知道最后能不能提前交稿。</p>
 <h2 id="s2">5.2　等一个月，工作量能少多少</h2>
-<p>假设一个项目开工后只能使用最初选定的工具。今天要做 12 个月，等待一个月预计能省下 1.7 个月的工作。等过这一个月后还要做约 10.3 个月，加起来 11.3 个月。在只关心完工日期的条件下，这一次等待值得考虑。</p>
-<p>这是<a href="https://arxiv.org/html/2612.38354v1#S4">论文第四节</a>的估算思路。作者按历史上不定期发生的降价估计，每等一个月，预计可节约当前工作量的大约 14%。因此他们用 1 ÷ 0.14 估算分界点，约为七个月。论文用更精细的数值得到约 7.2 个月。</p>
-<p><strong>七个月指用当下工具做完项目所需的工期。</strong> 你不用先等上七个月。每次可用工具变化后，重新估算现在开工还要做多久。</p>
+<p>假设今天开工要做 12 个月。如果先等 1 个月，预计能少做 1.7 个月的工作，那时开工只要做 10.3 个月。从今天算，等待和工作合计 11.3 个月，预计能早 0.7 个月完成。</p>
+<p><a href="https://arxiv.org/html/2612.38354v1#S4">论文第四节</a>根据过去降价的频率和幅度估计，开工后不能换工具的项目，每多等一个月，平均可省下约 14% 的工作时间。12 个月的 14% 约为 1.7 个月。换成 4 个月的项目，同样的比例只省 0.56 个月，抵不上等的那一个月。</p>
+<p>多大的项目恰好能省下一个月？用 1 除以 14%，大约是七个月。论文用取整前的数字算出约 7.2 个月。<strong>这个数字指今天开工需要做多久。</strong> 如果现在估计只用四个月就能完成，按这条规则今天就开工。</p>
 <h2 id="s3">5.3　把不同规则放回历史，哪一种表现好</h2>
-<p>作者让同一套规则经历 34 条历史价格变化。每次都和立刻开工比较。下表取自<a href="https://arxiv.org/html/2612.38354v1#A4.T7">附录表 7</a>，假定开工后不能受益于新工具，只看完成日期。负数表示用时更长。</p>
+<p>首页的四行都从团队接到项目的那天开始计时。第一种办法当天开工。其他三种办法分别这样决定哪天开始。</p>
+<ul>
+<li><strong>第一次降价就开始。</strong> 找到第一个能达到同样要求、费用更低的模型，当天就用它开工。在开头的例子里，这一天在 8 月。</li>
+<li><strong>事先选好开工日。</strong> 第一天就根据以往的降价速度，估计哪天开工能最早完成。选好以后，哪怕实际降价提前或推迟，也照原定日期开工。</li>
+<li><strong>每次降价后重新估算。</strong> 第一天就估算现在开工要做多久。如果多等一个月预计能省下超过一个月的工作，就先等。每次降价时再算一遍，一旦预计省下的时间小于或等于等待时间，就开工。</li>
+</ul>
+<p><strong>先看 5 月到 12 月这一次。</strong> 论文用其他来源的价格记录估计降价速度，避免提前用到这次测试后来的报价。单独算这个例子时，决定是否开工的分界点是 7.5 个月，和上一节用全部记录算出的 7.2 个月略有不同。</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
 <thead>
 <tr>
-<th>现在需要的工期</th>
-<th>总等下一次降价</th>
-<th>预先定好日期</th>
-<th>按更新后的剩余工期决定</th>
+<th>做决定的时间</th>
+<th>这时开工要做多久</th>
+<th>每次降价后重新估算的结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025 年 5 月</td>
+<td>12 个月</td>
+<td>超过 7.5 个月，等一次降价。</td>
+</tr>
+<tr>
+<td>2025 年 8 月</td>
+<td>9.1 个月</td>
+<td>仍然超过 7.5 个月，继续等。</td>
+</tr>
+<tr>
+<td>2025 年 12 月</td>
+<td>0.9 个月</td>
+<td>已经低于 7.5 个月，当天开工。</td>
+</tr>
+</tbody>
+</table></div>
+<p>按<a href="sources.html">第二章</a>的报价日期，从 5 月到 12 月等了约 6.3 个月，再做 0.9 个月，一共约 7.2 个月。这里算的是从接到项目到完成的总时间，恰好与上一节的分界点数值相同。</p>
+<p><strong>再看首页的一年项目。</strong> 研究者分别用 34 组历史报价做了模拟。<a href="https://arxiv.org/html/2612.38354v1#A4.T7">论文表 7</a>给出平均节省的比例。每次降价后重新估算，平均能省 30%，也就是 12 × 30% ＝ 3.6 个月。用 12 减去 3.6，得到的 <strong>8.4 个月已经包含等待和工作</strong>。单凭这个平均数，算不出团队等了几个月才开工。</p>
+<p>下表把论文里的比例都换成了从接到项目到完成的月数。原文将比例取到整数，换算结果都是近似值。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>当天开工</th>
+<th>首次降价就开工</th>
+<th>按事先选好的日期开工</th>
+<th>每次降价后重新估算</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1 个月</td>
-<td>−365%</td>
-<td>0%</td>
-<td>0%</td>
+<td>4.65 个月</td>
+<td>1 个月</td>
+<td>1 个月</td>
 </tr>
 <tr>
 <td>4 个月</td>
-<td>−50%</td>
-<td>−10%</td>
-<td>0%</td>
+<td>6 个月</td>
+<td>4.4 个月</td>
+<td>4 个月</td>
 </tr>
 <tr>
 <td>8 个月</td>
-<td>2%</td>
-<td>−6%</td>
-<td>2%</td>
+<td>7.84 个月</td>
+<td>8.48 个月</td>
+<td>7.84 个月</td>
 </tr>
 <tr>
 <td>12 个月</td>
-<td>19%</td>
-<td>3%</td>
-<td>30%</td>
+<td>9.72 个月</td>
+<td>11.64 个月</td>
+<td>8.4 个月</td>
 </tr>
 <tr>
 <td>24 个月</td>
-<td>37%</td>
-<td>38%</td>
-<td>59%</td>
+<td>15.12 个月</td>
+<td>14.88 个月</td>
+<td>9.84 个月</td>
 </tr>
 </tbody>
 </table></div>
-<p>原本一个月的任务如果多花 365% 的时间，总用时就变成约 4.65 个月。对于一年项目，按剩余工期决定平均节约 30%，换算成 3.6 个月。上面都是模拟的平均结果，单条价格记录可能相差很大。</p>
-<p><a href="index.html#chart">切换 11 种项目规模和两种目标</a>　·　<a href="timing.csv">下载比较表</a></p>
+<p>把首页的工期改成一个月试试。等到第一次降价才开始，平均要 4.65 个月才能做完。先估算工期的团队会在第一天就开工。</p>
+<p><a href="index.html#chart">在首页比较 11 种工期</a>　·　<a href="timing.csv">下载原表的节省比例</a></p>
 <figure id="chart" class="model" data-rows="[{&quot;months&quot;:&quot;0.5&quot;,&quot;best&quot;:&quot;0&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;0&quot;,&quot;fixed&quot;:&quot;0&quot;,&quot;always&quot;:&quot;-784&quot;,&quot;cost_best&quot;:&quot;0&quot;,&quot;cost_release&quot;:&quot;0&quot;,&quot;cost_smooth&quot;:&quot;0&quot;,&quot;cost_fixed&quot;:&quot;0&quot;,&quot;cost_always&quot;:&quot;-365&quot;},{&quot;months&quot;:&quot;1&quot;,&quot;best&quot;:&quot;0&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;0&quot;,&quot;fixed&quot;:&quot;0&quot;,&quot;always&quot;:&quot;-365&quot;,&quot;cost_best&quot;:&quot;2&quot;,&quot;cost_release&quot;:&quot;0&quot;,&quot;cost_smooth&quot;:&quot;0&quot;,&quot;cost_fixed&quot;:&quot;0&quot;,&quot;cost_always&quot;:&quot;-155&quot;},{&quot;months&quot;:&quot;2&quot;,&quot;best&quot;:&quot;2&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;0&quot;,&quot;fixed&quot;:&quot;0&quot;,&quot;always&quot;:&quot;-155&quot;,&quot;cost_best&quot;:&quot;11&quot;,&quot;cost_release&quot;:&quot;0&quot;,&quot;cost_smooth&quot;:&quot;-51&quot;,&quot;cost_fixed&quot;:&quot;-10&quot;,&quot;cost_always&quot;:&quot;-50&quot;},{&quot;months&quot;:&quot;3&quot;,&quot;best&quot;:&quot;7&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;0&quot;,&quot;fixed&quot;:&quot;0&quot;,&quot;always&quot;:&quot;-85&quot;,&quot;cost_best&quot;:&quot;19&quot;,&quot;cost_release&quot;:&quot;0&quot;,&quot;cost_smooth&quot;:&quot;-11&quot;,&quot;cost_fixed&quot;:&quot;-18&quot;,&quot;cost_always&quot;:&quot;-16&quot;},{&quot;months&quot;:&quot;4&quot;,&quot;best&quot;:&quot;11&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;-51&quot;,&quot;fixed&quot;:&quot;-10&quot;,&quot;always&quot;:&quot;-50&quot;,&quot;cost_best&quot;:&quot;27&quot;,&quot;cost_release&quot;:&quot;2&quot;,&quot;cost_smooth&quot;:&quot;13&quot;,&quot;cost_fixed&quot;:&quot;-6&quot;,&quot;cost_always&quot;:&quot;2&quot;},{&quot;months&quot;:&quot;6&quot;,&quot;best&quot;:&quot;19&quot;,&quot;release&quot;:&quot;0&quot;,&quot;smooth&quot;:&quot;-11&quot;,&quot;fixed&quot;:&quot;-18&quot;,&quot;always&quot;:&quot;-16&quot;,&quot;cost_best&quot;:&quot;39&quot;,&quot;cost_release&quot;:&quot;30&quot;,&quot;cost_smooth&quot;:&quot;32&quot;,&quot;cost_fixed&quot;:&quot;3&quot;,&quot;cost_always&quot;:&quot;19&quot;},{&quot;months&quot;:&quot;8&quot;,&quot;best&quot;:&quot;27&quot;,&quot;release&quot;:&quot;2&quot;,&quot;smooth&quot;:&quot;13&quot;,&quot;fixed&quot;:&quot;-6&quot;,&quot;always&quot;:&quot;2&quot;,&quot;cost_best&quot;:&quot;50&quot;,&quot;cost_release&quot;:&quot;45&quot;,&quot;cost_smooth&quot;:&quot;45&quot;,&quot;cost_fixed&quot;:&quot;17&quot;,&quot;cost_always&quot;:&quot;28&quot;},{&quot;months&quot;:&quot;12&quot;,&quot;best&quot;:&quot;39&quot;,&quot;release&quot;:&quot;30&quot;,&quot;smooth&quot;:&quot;32&quot;,&quot;fixed&quot;:&quot;3&quot;,&quot;always&quot;:&quot;19&quot;,&quot;cost_best&quot;:&quot;62&quot;,&quot;cost_release&quot;:&quot;59&quot;,&quot;cost_smooth&quot;:&quot;61&quot;,&quot;cost_fixed&quot;:&quot;38&quot;,&quot;cost_always&quot;:&quot;37&quot;},{&quot;months&quot;:&quot;16&quot;,&quot;best&quot;:&quot;50&quot;,&quot;release&quot;:&quot;45&quot;,&quot;smooth&quot;:&quot;45&quot;,&quot;fixed&quot;:&quot;17&quot;,&quot;always&quot;:&quot;28&quot;,&quot;cost_best&quot;:&quot;70&quot;,&quot;cost_release&quot;:&quot;68&quot;,&quot;cost_smooth&quot;:&quot;69&quot;,&quot;cost_fixed&quot;:&quot;52&quot;,&quot;cost_always&quot;:&quot;41&quot;},{&quot;months&quot;:&quot;24&quot;,&quot;best&quot;:&quot;62&quot;,&quot;release&quot;:&quot;59&quot;,&quot;smooth&quot;:&quot;61&quot;,&quot;fixed&quot;:&quot;38&quot;,&quot;always&quot;:&quot;37&quot;,&quot;cost_best&quot;:&quot;78&quot;,&quot;cost_release&quot;:&quot;77&quot;,&quot;cost_smooth&quot;:&quot;76&quot;,&quot;cost_fixed&quot;:&quot;63&quot;,&quot;cost_always&quot;:&quot;46&quot;},{&quot;months&quot;:&quot;36&quot;,&quot;best&quot;:&quot;73&quot;,&quot;release&quot;:&quot;71&quot;,&quot;smooth&quot;:&quot;71&quot;,&quot;fixed&quot;:&quot;55&quot;,&quot;always&quot;:&quot;43&quot;,&quot;cost_best&quot;:&quot;84&quot;,&quot;cost_release&quot;:&quot;83&quot;,&quot;cost_smooth&quot;:&quot;82&quot;,&quot;cost_fixed&quot;:&quot;69&quot;,&quot;cost_always&quot;:&quot;48&quot;}]">
-<div class="caption"><span>论文模拟 · Liu 与 Zheng</span><a href="https://arxiv.org/html/2612.38354v1#A4.T7">原文表 7 ↗</a></div>
-<h2>等到新模型，能提早完工吗？</h2>
-<div class="picker"><label for="duration">现在开工要多久？</label><select id="duration"><option>12 个月</option></select></div>
-<div class="goals" role="group" aria-label="比较目标"><button data-cost="" aria-pressed="true">只看完工时间</button><button data-cost="cost_" aria-pressed="false">同时计入劳动成本</button></div>
+<div class="caption"><span>Liu 与 Zheng · 34 组历史价格模拟</span><a href="https://arxiv.org/html/2612.38354v1#A4.T7">论文表 7 ↗</a></div>
+<h2>等 AI 降价，能更早完工吗？</h2>
+<div class="picker"><label for="duration">今天就开工，做完要多久？</label><select id="duration"><option>12 个月</option></select></div>
+<div class="goals" role="group" aria-label="比较目标"><button data-cost="" aria-pressed="true">比完工时间</button><button data-cost="cost_" aria-pressed="false">把人力也算进去</button></div>
+<p class="measure">从今天算到做完。平均用时包括等待。</p>
 <div class="bars" aria-live="polite"></div>
-<p class="take" aria-live="polite">一年项目按剩余工期决定，模拟中平均比立刻开始少用约 3.6 个月。</p>
-<figcaption>作者按 34 条历史价格记录模拟，假定开工后不能换工具，开工前价格减半时工期也减半。<br><a href="timing.html#s3">了解计算方法</a>　<a href="work.html#effort">用自己的记录算用时 ↗</a></figcaption>
+<p class="take" aria-live="polite">今天开工要 12 个月。每次降价后重新估算工期，平均用时约 8.4 个月，包括等待。</p>
+<figcaption>假设同等能力的 AI 价格减半，工期也减半。开工后不能换工具。<br><a href="timing.html#s3">看一次从 5 月到 12 月的演算 ↗</a>　<a href="work.html#effort">算算自己省了多少时间 ↗</a></figcaption>
 <noscript><a href="data.html">查看数据表</a></noscript>
 </figure>
 <h2 id="s4">5.4　自己能中途换工具，结论怎样改变</h2>
-<p>写毕业论文时，今天核实的原始文献，明年的工具也能使用。开工后仍能享受进步，延后阅读的理由就弱了。相反，为某个即将停用的接口逐行写特殊适配，换工具之后可能要从头再来。</p>
-<p>如果你还要准备考试，个人投入的每小时都有其他用途。论文把这种取舍写成一个权重。每做一个月的工作都和晚交一个月同样让你介意时，总成本就等于从今天到完工的月数加上实际工作的月数。切换网页上的第二种目标时，图中显示的是这种总成本的变化。</p>
-<p>遇到固定的论文提交日，先扣掉审阅和修改时间，再倒推最晚开工日。平均能省时间的方案，依然可能让你错过唯一一次提交。</p>
+<p>写毕业论文时，今天查到的原始文献，换一个工具照样能用。你可以今天就开始读，以后再用新模型帮忙整理。为某一款软件编写专用接口就不同了。如果下个月确定要换软件，今天写的代码可能得重写。</p>
+<p>如果你还要准备考试，即使交稿时间相同，少工作一个月也能多留一个月复习。首页的第二个选项给出一种算法。每经过一个月计 1 分，其中你实际工作的月份再加 1 分，合计越低越好。比如等两个月、工作三个月，实际五个月完成，合计是 2 ＋ 3 × 2 ＝ 8 分。这样算时，等一个月只要能省下超过半个月的工作就值得考虑。分数表示这套算法下的代价，无法直接当成完工月数。</p>
+<h3 id="exercise">练习　算出自己最晚哪天要开始</h3>
+<p>找一项有明确期限的任务。从今天开始按自然日计数，先给最后的审阅和修改留出时间，再扣除旧办法完成任务需要的天数。剩下的天数就是你最多能等多久。下面假设每天都能工作，从当天早晨算到当天晚上算一天。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="数据表格，可横向滚动"><table>
+<thead>
+<tr>
+<th>记录什么</th>
+<th>填写示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>今天是哪天，什么时候必须交？</td>
+<td>今天是 6 月 1 日早晨，6 月 10 日晚上交稿，共 10 天。</td>
+</tr>
+<tr>
+<td>审阅和修改要留哪几天？</td>
+<td>留出 6 月 9 日和 10 日两天。</td>
+</tr>
+<tr>
+<td>用现有工具要做几天？最晚哪天开工？</td>
+<td>要做 6 天，从 6 月 3 日早晨做到 8 日晚上。我最多等 2 天。</td>
+</tr>
+<tr>
+<td>新工具满足什么条件才值得等？</td>
+<td>假如新版到 3 日早晨才能用，我已经等了两天。新工具要在不到 4 天内做完，才会比 1 日直接开工更早完成初稿。</td>
+</tr>
+</tbody>
+</table></div>
 
 <nav class="turn"><a href="work.html">← 入职第一年，谁从 AI 中获益</a><a href="career.html">选方向时，哪些投入可以带走 →</a></nav></article></main>
 <footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>

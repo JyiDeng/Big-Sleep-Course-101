@@ -32,6 +32,10 @@ python3 -m venv .venv
 .venv/bin/python tools/build.py
 .venv/bin/python tools/check.py
 </code></pre>
+<p>如果本机已安装 Chrome 和 Python 版 Playwright，还可以在项目根目录运行两组浏览器测试。第一组检查桌面布局和导航，第二组检查图表数值、手机和桌面上的填写与下载，以及第四章的用时计算。</p>
+<pre><code class="language-sh">python3 tools/check_viewport.py
+python3 tools/check_exercises.py
+</code></pre>
 <p>主课在 reading 目录。原版教学案例、工作表和复算练习分别放在 chapters、worksheets、practice 目录中。修改数据请同步核对 DATA.md 中的来源和单位。请优先修改原文，再重新构建 docs 中的 HTML。网页模板由 tools/build.py 生成，样式与互动程序分别在 docs 的 CSS 和 JavaScript 文件中。下载后可直接用浏览器打开 docs/index.html。</p>
 <p>提交前请核对生成的页面与原文，保留原始数据、对照条件和未通过的案例。请勿提交本地私人目录、访问凭据和未获许可的素材。</p>
 <h2 id="s3">许可</h2>

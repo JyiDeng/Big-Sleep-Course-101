@@ -75,6 +75,8 @@ def render(source):
             ident = "s" + str(len(toc)+1)
             token.attrSet("id", ident)
             toc.append((ident, tokens[i+1].content))
+        if token.type == "heading_open" and token.tag == "h3" and tokens[i+1].content.startswith("练习　"):
+            token.attrSet("id", "exercise")
         if token.type == "html_block" and not re.fullmatch(r"\s*(?:</?details>|<summary>[^<>]*</summary>)+\s*", token.content.strip().replace("\n", "")):
             raise ValueError("Only native details blocks are allowed")
         for t in token.children or []:
@@ -141,6 +143,13 @@ def reading_page(i):
     if path == "timing.html":
         body = body.replace('<h2 id="s4">', chart() + '<h2 id="s4">')
     jumps = "".join(f'<a href="#{ident}">{html.escape(name)}</a>' for ident, name in toc)
+    lead = ""
+    if i < len(CHAPTERS):
+        lead, section, rest = body.partition('<h2 id="s1">')
+        body = section + rest
+        exercise = re.search(r'<h3 id="exercise">(.+?)</h3>', body)
+        assert exercise and body.count('<th>填写示例</th>') == 1, source
+        jumps += f'<a class="exercise-link" href="#exercise">{exercise[1]} →</a>'
     prev = ('index.html', '课程首页') if i == 0 else (PAGES[i-1][1], PAGES[i-1][2])
     nxt = (PAGES[i+1][1], PAGES[i+1][2]) if i + 1 < len(PAGES) else ('index.html', '课程首页')
     links = f'<nav class="turn"><a href="{prev[0]}">← {prev[1]}</a><a href="{nxt[0]}">{nxt[1]} →</a></nav>'
@@ -151,7 +160,7 @@ def reading_page(i):
 <div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>{marker}
 <a class="source" href="{SOURCE}/blob/main/{source}">Markdown 原文 ↗</a></div>
 <h1>{html.escape(title)}</h1>
-<details class="jump" open><summary>本页目录</summary>{jumps}</details>
+{lead}<details class="jump" open><summary>本页目录</summary>{jumps}</details>
 {body}
 {links}</article></main>"""
     return frame(label, body, desc)

@@ -53,7 +53,8 @@ def records(key):
 
 def rebase(source, target):
     if target.startswith("https://jyideng.github.io/Big-Sleep-Course-101/"):
-        return "index.html" + target.split("Big-Sleep-Course-101/", 1)[1]
+        relative = target.split("Big-Sleep-Course-101/", 1)[1]
+        return ("index.html" if not relative or relative.startswith("#") else "") + relative
     split = urlsplit(target)
     if split.scheme or not split.path:
         return target
@@ -101,7 +102,7 @@ def frame(title, text, desc, home=False):
 <a class="skip" href="#main">跳到正文</a>
 <header class="mast"><div class="wrap mast-in">
 <a href="index.html" class="brand"><img alt="" src="moon.svg" width="33" height="33">大眠理论</a>
-<nav aria-label="主要导航"><a href="index.html#chapters">全书目录</a><a href="data.html">数据来源</a><a href="index.html#resources">练习与附录</a><a class="git" href="{SOURCE}">GitHub <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="主要导航"><a class="start-link" href="index.html">首页</a><a href="index.html#chapters">全书目录</a><a href="data.html">数据来源</a><a href="index.html#resources">练习与附录</a><a class="git" href="{SOURCE}">GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
 {text}
 <footer class="wrap foot"><div><b>大眠理论</b>　<span>Big Sleep Course 101</span></div>
@@ -145,8 +146,8 @@ def reading_page(i):
     links = f'<nav class="turn"><a href="{prev[0]}">← {prev[1]}</a><a href="{nxt[0]}">{nxt[1]} →</a></nav>'
     if (source, path, label, desc) in PRACTICE:
         marker = "附录 · 教学案例 " + str(PRACTICE.index((source, path, label, desc))+1)
-    body = f"""<main id="main" class="wrap shell">{side}
-<article class="lesson">
+    body = f"""<main id="main" class="wrap shell" tabindex="-1">{side}
+<article class="lesson" tabindex="0" aria-label="正文">
 <div class="byline"><a href="index.html#chapters">大眠理论</a><span>/</span>{marker}
 <a class="source" href="{SOURCE}/blob/main/{source}">Markdown 原文 ↗</a></div>
 <h1>{html.escape(title)}</h1>
